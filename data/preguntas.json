@@ -1,0 +1,2674 @@
+[
+  {
+    "id": "carotida-comun-alternativa",
+    "item": "carotida-comun",
+    "type": "alternativa",
+    "prompt": "¿Qué arteria asciende por la vaina carotídea antes de dividirse en una rama interna y otra externa?",
+    "answer": "Arteria carótida común",
+    "options": [
+      "Arteria carótida común",
+      "Arteria carótida externa",
+      "Arteria carótida interna"
+    ]
+  },
+  {
+    "id": "carotida-comun-escrita",
+    "item": "carotida-comun",
+    "type": "escrita",
+    "prompt": "¿Qué arteria asciende por la vaina carotídea antes de dividirse en una rama interna y otra externa?"
+  },
+  {
+    "id": "carotida-externa-alternativa",
+    "item": "carotida-externa",
+    "type": "alternativa",
+    "prompt": "¿Qué vaso da origen a las arterias maxilar y temporal superficial?",
+    "answer": "Arteria carótida externa",
+    "options": [
+      "Arteria carótida externa",
+      "Arteria carótida interna",
+      "Arteria carótida común"
+    ]
+  },
+  {
+    "id": "carotida-interna-alternativa",
+    "item": "carotida-interna",
+    "type": "alternativa",
+    "prompt": "¿Qué rama de la bifurcación carotídea asciende habitualmente sin dar ramas cervicales?",
+    "answer": "Arteria carótida interna",
+    "options": [
+      "Arteria carótida interna",
+      "Arteria carótida externa",
+      "Arteria carótida común"
+    ]
+  },
+  {
+    "id": "carotida-interna-escrita",
+    "item": "carotida-interna",
+    "type": "escrita",
+    "prompt": "¿Qué rama de la bifurcación carotídea asciende habitualmente sin dar ramas cervicales?"
+  },
+  {
+    "id": "maxilar-art-alternativa",
+    "item": "maxilar-art",
+    "type": "alternativa",
+    "prompt": "¿Qué rama terminal de la carótida externa recorre la fosa infratemporal y alcanza la fosa pterigopalatina?",
+    "answer": "Arteria maxilar",
+    "options": [
+      "Arteria maxilar",
+      "Arteria laberíntica",
+      "Arteria oftálmica",
+      "Porción mandibular de la arteria maxilar"
+    ]
+  },
+  {
+    "id": "temporal-superficial-alternativa",
+    "item": "temporal-superficial",
+    "type": "alternativa",
+    "prompt": "¿Qué rama terminal de la carótida externa asciende inmediatamente por delante de la oreja?",
+    "answer": "Arteria temporal superficial",
+    "options": [
+      "Arteria temporal superficial",
+      "Arteria meníngea accesoria",
+      "Arteria facial",
+      "Arterias espinales posteriores"
+    ]
+  },
+  {
+    "id": "temporal-superficial-escrita",
+    "item": "temporal-superficial",
+    "type": "escrita",
+    "prompt": "¿Qué rama terminal de la carótida externa asciende inmediatamente por delante de la oreja?"
+  },
+  {
+    "id": "porcion-mandibular-alternativa",
+    "item": "porcion-mandibular",
+    "type": "alternativa",
+    "prompt": "¿En qué porción de la arteria maxilar nacen típicamente la meníngea media y la alveolar inferior?",
+    "answer": "Porción mandibular de la arteria maxilar",
+    "options": [
+      "Porción mandibular de la arteria maxilar",
+      "Porción pterigoidea de la arteria maxilar",
+      "Porción pterigopalatina de la arteria maxilar"
+    ]
+  },
+  {
+    "id": "porcion-pterigoidea-alternativa",
+    "item": "porcion-pterigoidea",
+    "type": "alternativa",
+    "prompt": "¿Qué porción de la arteria maxilar da las ramas temporales profundas?",
+    "answer": "Porción pterigoidea de la arteria maxilar",
+    "options": [
+      "Porción pterigoidea de la arteria maxilar",
+      "Porción pterigopalatina de la arteria maxilar",
+      "Porción mandibular de la arteria maxilar"
+    ]
+  },
+  {
+    "id": "porcion-pterigoidea-escrita",
+    "item": "porcion-pterigoidea",
+    "type": "escrita",
+    "prompt": "¿Qué porción de la arteria maxilar da las ramas temporales profundas?"
+  },
+  {
+    "id": "porcion-pterigopalatina-alternativa",
+    "item": "porcion-pterigopalatina",
+    "type": "alternativa",
+    "prompt": "¿Qué porción de la arteria maxilar se encuentra en la fosa situada inmediatamente detrás del maxilar?",
+    "answer": "Porción pterigopalatina de la arteria maxilar",
+    "options": [
+      "Porción pterigopalatina de la arteria maxilar",
+      "Porción pterigoidea de la arteria maxilar",
+      "Porción mandibular de la arteria maxilar"
+    ]
+  },
+  {
+    "id": "meningea-media-alternativa",
+    "item": "meningea-media",
+    "type": "alternativa",
+    "prompt": "¿Qué arteria suele pasar entre las raíces del nervio auriculotemporal y entra por el foramen espinoso?",
+    "answer": "Arteria meníngea media",
+    "options": [
+      "Arteria meníngea media",
+      "Arteria laberíntica",
+      "Arteria alveolar inferior",
+      "Porción pterigopalatina de la arteria maxilar"
+    ]
+  },
+  {
+    "id": "meningea-media-escrita",
+    "item": "meningea-media",
+    "type": "escrita",
+    "prompt": "¿Qué arteria suele pasar entre las raíces del nervio auriculotemporal y entra por el foramen espinoso?"
+  },
+  {
+    "id": "alveolar-inf-art-alternativa",
+    "item": "alveolar-inf-art",
+    "type": "alternativa",
+    "prompt": "¿Qué arteria entra en el conducto mandibular con un nervio de nombre equivalente?",
+    "answer": "Arteria alveolar inferior",
+    "options": [
+      "Arteria alveolar inferior",
+      "Arteria angular",
+      "Arteria carótida externa",
+      "Porción pterigopalatina de la arteria maxilar"
+    ]
+  },
+  {
+    "id": "milohioidea-art-alternativa",
+    "item": "milohioidea-art",
+    "type": "alternativa",
+    "prompt": "¿Qué rama emite la arteria alveolar inferior antes de entrar al foramen mandibular y que irriga el piso muscular de la boca?",
+    "answer": "Arteria milohioidea",
+    "options": [
+      "Arteria milohioidea",
+      "Arteria vertebral",
+      "Arteria carótida interna",
+      "Arteria oftálmica"
+    ]
+  },
+  {
+    "id": "milohioidea-art-escrita",
+    "item": "milohioidea-art",
+    "type": "escrita",
+    "prompt": "¿Qué rama emite la arteria alveolar inferior antes de entrar al foramen mandibular y que irriga el piso muscular de la boca?"
+  },
+  {
+    "id": "temporal-prof-ant-alternativa",
+    "item": "temporal-prof-ant",
+    "type": "alternativa",
+    "prompt": "¿Qué arteria de la segunda porción de la maxilar irriga la cara profunda del músculo temporal en su zona anterior?",
+    "answer": "Arteria temporal profunda anterior",
+    "options": [
+      "Arteria temporal profunda anterior",
+      "Arteria temporal profunda posterior",
+      "Arteria temporal superficial"
+    ]
+  },
+  {
+    "id": "temporal-prof-post-alternativa",
+    "item": "temporal-prof-post",
+    "type": "alternativa",
+    "prompt": "¿Qué arteria de la segunda porción de la maxilar irriga la cara profunda del músculo temporal en su zona posterior?",
+    "answer": "Arteria temporal profunda posterior",
+    "options": [
+      "Arteria temporal profunda posterior",
+      "Arteria temporal superficial",
+      "Arteria temporal profunda anterior"
+    ]
+  },
+  {
+    "id": "temporal-prof-post-escrita",
+    "item": "temporal-prof-post",
+    "type": "escrita",
+    "prompt": "¿Qué arteria de la segunda porción de la maxilar irriga la cara profunda del músculo temporal en su zona posterior?"
+  },
+  {
+    "id": "facial-art-alternativa",
+    "item": "facial-art",
+    "type": "alternativa",
+    "prompt": "¿Qué rama de la carótida externa cruza el borde inferior mandibular justo por delante del masetero?",
+    "answer": "Arteria facial",
+    "options": [
+      "Arteria facial",
+      "Arteria maxilar",
+      "Arteria milohioidea",
+      "Arteria carótida común"
+    ]
+  },
+  {
+    "id": "angular-alternativa",
+    "item": "angular",
+    "type": "alternativa",
+    "prompt": "¿Qué arteria asciende hacia el canto medial en el patrón clásico de terminación de la facial?",
+    "answer": "Arteria angular",
+    "options": [
+      "Arteria angular",
+      "Arteria espinal anterior",
+      "Arteria etmoidal anterior",
+      "Porción pterigopalatina de la arteria maxilar"
+    ]
+  },
+  {
+    "id": "angular-escrita",
+    "item": "angular",
+    "type": "escrita",
+    "prompt": "¿Qué arteria asciende hacia el canto medial en el patrón clásico de terminación de la facial?"
+  },
+  {
+    "id": "etmoidal-ant-alternativa",
+    "item": "etmoidal-ant",
+    "type": "alternativa",
+    "prompt": "¿Qué rama de la arteria oftálmica alcanza la fosa craneal anterior por el conducto etmoidal anterior y aporta ramas nasales?",
+    "answer": "Arteria etmoidal anterior",
+    "options": [
+      "Arteria etmoidal anterior",
+      "Arteria alveolar inferior",
+      "Arteria facial",
+      "Arteria temporal superficial"
+    ]
+  },
+  {
+    "id": "oftalmica-art-alternativa",
+    "item": "oftalmica-art",
+    "type": "alternativa",
+    "prompt": "¿Qué arteria atraviesa el conducto óptico junto a II?",
+    "answer": "Arteria oftálmica",
+    "options": [
+      "Arteria oftálmica",
+      "Arteria meníngea accesoria",
+      "Porción pterigopalatina de la arteria maxilar",
+      "Arteria espinal anterior"
+    ]
+  },
+  {
+    "id": "oftalmica-art-escrita",
+    "item": "oftalmica-art",
+    "type": "escrita",
+    "prompt": "¿Qué arteria atraviesa el conducto óptico junto a II?"
+  },
+  {
+    "id": "meningea-accesoria-alternativa",
+    "item": "meningea-accesoria",
+    "type": "alternativa",
+    "prompt": "Además de V3, ¿qué arteria puede dar un ramo que asciende por el foramen oval?",
+    "answer": "Arteria meníngea accesoria",
+    "options": [
+      "Arteria meníngea accesoria",
+      "Arteria carótida interna",
+      "Porción mandibular de la arteria maxilar",
+      "Porción pterigopalatina de la arteria maxilar"
+    ]
+  },
+  {
+    "id": "laberintica-art-alternativa",
+    "item": "laberintica-art",
+    "type": "alternativa",
+    "prompt": "¿Qué arteria entra al meato acústico interno para irrigar el órgano de la audición y equilibrio?",
+    "answer": "Arteria laberíntica",
+    "options": [
+      "Arteria laberíntica",
+      "Arteria temporal profunda anterior",
+      "Arteria timpánica superior",
+      "Arteria vertebral"
+    ]
+  },
+  {
+    "id": "laberintica-art-escrita",
+    "item": "laberintica-art",
+    "type": "escrita",
+    "prompt": "¿Qué arteria entra al meato acústico interno para irrigar el órgano de la audición y equilibrio?"
+  },
+  {
+    "id": "meningea-post-alternativa",
+    "item": "meningea-post",
+    "type": "alternativa",
+    "prompt": "¿Qué arteria de la tabla está relacionada con la irrigación dural de la fosa craneal posterior y la región del foramen yugular?",
+    "answer": "Arteria meníngea posterior",
+    "options": [
+      "Arteria meníngea posterior",
+      "Porción mandibular de la arteria maxilar",
+      "Arteria timpánica superior",
+      "Arteria espinal anterior"
+    ]
+  },
+  {
+    "id": "timpanica-sup-alternativa",
+    "item": "timpanica-sup",
+    "type": "alternativa",
+    "prompt": "¿Qué pequeña rama de la meníngea media se relaciona con el trayecto del petroso menor hacia la región del oído medio?",
+    "answer": "Arteria timpánica superior",
+    "options": [
+      "Arteria timpánica superior",
+      "Ramas meníngeas junto al foramen lacerum",
+      "Arteria temporal profunda anterior",
+      "Arteria angular"
+    ]
+  },
+  {
+    "id": "timpanica-sup-escrita",
+    "item": "timpanica-sup",
+    "type": "escrita",
+    "prompt": "¿Qué pequeña rama de la meníngea media se relaciona con el trayecto del petroso menor hacia la región del oído medio?"
+  },
+  {
+    "id": "ramas-amm-alternativa",
+    "item": "ramas-amm",
+    "type": "alternativa",
+    "prompt": "¿Qué referencia del rotulado se conserva como observación de vasos pequeños y variables junto al agujero rasgado anterior?",
+    "answer": "Ramas meníngeas junto al foramen lacerum",
+    "options": [
+      "Ramas meníngeas junto al foramen lacerum",
+      "Arteria etmoidal anterior",
+      "Arterias espinales posteriores",
+      "Arteria temporal superficial"
+    ]
+  },
+  {
+    "id": "vert-art-alternativa",
+    "item": "vert-art",
+    "type": "alternativa",
+    "prompt": "¿Qué arterias pares atraviesan el foramen magno y luego se unen para formar la basilar?",
+    "answer": "Arteria vertebral",
+    "options": [
+      "Arteria vertebral",
+      "Arteria etmoidal anterior",
+      "Arteria meníngea media",
+      "Arteria temporal superficial"
+    ]
+  },
+  {
+    "id": "vert-art-escrita",
+    "item": "vert-art",
+    "type": "escrita",
+    "prompt": "¿Qué arterias pares atraviesan el foramen magno y luego se unen para formar la basilar?"
+  },
+  {
+    "id": "espinal-ant-alternativa",
+    "item": "espinal-ant",
+    "type": "alternativa",
+    "prompt": "¿Qué vaso impar desciende relacionado con la fisura mediana anterior de la médula espinal?",
+    "answer": "Arteria espinal anterior",
+    "options": [
+      "Arteria espinal anterior",
+      "Arteria milohioidea",
+      "Arteria laberíntica",
+      "Arteria temporal profunda posterior"
+    ]
+  },
+  {
+    "id": "espinal-post-alternativa",
+    "item": "espinal-post",
+    "type": "alternativa",
+    "prompt": "¿Qué vasos espinales se relacionan con la superficie posterior de la médula?",
+    "answer": "Arterias espinales posteriores",
+    "options": [
+      "Arterias espinales posteriores",
+      "Arteria carótida externa",
+      "Arteria milohioidea",
+      "Arteria espinal anterior"
+    ]
+  },
+  {
+    "id": "espinal-post-escrita",
+    "item": "espinal-post",
+    "type": "escrita",
+    "prompt": "¿Qué vasos espinales se relacionan con la superficie posterior de la médula?"
+  },
+  {
+    "id": "facial-vena-alternativa",
+    "item": "facial-vena",
+    "type": "alternativa",
+    "prompt": "¿Qué vena superficial de la cara suele unirse con la división anterior de la retromandibular?",
+    "answer": "Vena facial",
+    "options": [
+      "Vena facial",
+      "Venas emisarias del foramen lacerum",
+      "Vena laberíntica",
+      "Vena meníngea media"
+    ]
+  },
+  {
+    "id": "retromandibular-alternativa",
+    "item": "retromandibular",
+    "type": "alternativa",
+    "prompt": "¿Qué vena se forma típicamente al unirse las venas temporal superficial y maxilar dentro de la parótida?",
+    "answer": "Vena retromandibular",
+    "options": [
+      "Vena retromandibular",
+      "Vena meníngea media",
+      "Vena yugular interna",
+      "Venas oftálmicas"
+    ]
+  },
+  {
+    "id": "retromandibular-escrita",
+    "item": "retromandibular",
+    "type": "escrita",
+    "prompt": "¿Qué vena se forma típicamente al unirse las venas temporal superficial y maxilar dentro de la parótida?"
+  },
+  {
+    "id": "yugular-interna-alternativa",
+    "item": "yugular-interna",
+    "type": "alternativa",
+    "prompt": "¿Qué vena continúa al seno sigmoideo y desciende por la vaina carotídea?",
+    "answer": "Vena yugular interna",
+    "options": [
+      "Vena yugular interna",
+      "Seno sigmoideo",
+      "Vena meníngea media",
+      "Vena laberíntica"
+    ]
+  },
+  {
+    "id": "oftalmicas-ven-alternativa",
+    "item": "oftalmicas-ven",
+    "type": "alternativa",
+    "prompt": "¿Qué grupo venoso drena la órbita y tiene un componente superior que pasa típicamente por la fisura orbitaria superior?",
+    "answer": "Venas oftálmicas",
+    "options": [
+      "Venas oftálmicas",
+      "Vena meníngea media",
+      "Seno petroso inferior",
+      "Vena retromandibular"
+    ]
+  },
+  {
+    "id": "oftalmicas-ven-escrita",
+    "item": "oftalmicas-ven",
+    "type": "escrita",
+    "prompt": "¿Qué grupo venoso drena la órbita y tiene un componente superior que pasa típicamente por la fisura orbitaria superior?"
+  },
+  {
+    "id": "meningea-media-ven-alternativa",
+    "item": "meningea-media-ven",
+    "type": "alternativa",
+    "prompt": "¿Qué vaso venoso acompaña a la arteria que entra al cráneo por el foramen espinoso?",
+    "answer": "Vena meníngea media",
+    "options": [
+      "Vena meníngea media",
+      "Vena yugular interna",
+      "Seno sigmoideo",
+      "Vena retromandibular"
+    ]
+  },
+  {
+    "id": "laberintica-ven-alternativa",
+    "item": "laberintica-ven",
+    "type": "alternativa",
+    "prompt": "¿Cómo denomina el rotulado al vaso venoso del oído interno asociado al meato, cuya ruta no se enseña como hallazgo constante?",
+    "answer": "Vena laberíntica",
+    "options": [
+      "Vena laberíntica",
+      "Venas oftálmicas",
+      "Vena meníngea media",
+      "Plexo venoso del canal hipogloso"
+    ]
+  },
+  {
+    "id": "laberintica-ven-escrita",
+    "item": "laberintica-ven",
+    "type": "escrita",
+    "prompt": "¿Cómo denomina el rotulado al vaso venoso del oído interno asociado al meato, cuya ruta no se enseña como hallazgo constante?"
+  },
+  {
+    "id": "seno-petroso-inf-alternativa",
+    "item": "seno-petroso-inf",
+    "type": "alternativa",
+    "prompt": "¿Qué seno dural lleva sangre del cavernoso hacia la región inicial de la yugular interna?",
+    "answer": "Seno petroso inferior",
+    "options": [
+      "Seno petroso inferior",
+      "Vena retromandibular",
+      "Vena laberíntica",
+      "Vena yugular interna"
+    ]
+  },
+  {
+    "id": "seno-sigmoideo-alternativa",
+    "item": "seno-sigmoideo",
+    "type": "alternativa",
+    "prompt": "¿Qué seno dural se continúa directamente con el bulbo yugular?",
+    "answer": "Seno sigmoideo",
+    "options": [
+      "Seno sigmoideo",
+      "Vena facial",
+      "Venas emisarias del foramen lacerum",
+      "Vena meníngea media"
+    ]
+  },
+  {
+    "id": "seno-sigmoideo-escrita",
+    "item": "seno-sigmoideo",
+    "type": "escrita",
+    "prompt": "¿Qué seno dural se continúa directamente con el bulbo yugular?"
+  },
+  {
+    "id": "plexo-hipogloso-alternativa",
+    "item": "plexo-hipogloso",
+    "type": "alternativa",
+    "prompt": "¿Qué red venosa acompaña a un nervio craneal en el canal situado junto al cóndilo occipital?",
+    "answer": "Plexo venoso del canal hipogloso",
+    "options": [
+      "Plexo venoso del canal hipogloso",
+      "Vena meníngea media",
+      "Venas emisarias del foramen lacerum",
+      "Vena laberíntica"
+    ]
+  },
+  {
+    "id": "venas-lacerum-alternativa",
+    "item": "venas-lacerum",
+    "type": "alternativa",
+    "prompt": "¿Qué tipo de comunicación venosa pequeña se describe en la región del foramen que está ocupado por fibrocartílago?",
+    "answer": "Venas emisarias del foramen lacerum",
+    "options": [
+      "Venas emisarias del foramen lacerum",
+      "Plexo venoso del canal hipogloso",
+      "Vena laberíntica",
+      "Vena facial"
+    ]
+  },
+  {
+    "id": "venas-lacerum-escrita",
+    "item": "venas-lacerum",
+    "type": "escrita",
+    "prompt": "¿Qué tipo de comunicación venosa pequeña se describe en la región del foramen que está ocupado por fibrocartílago?"
+  },
+  {
+    "id": "temporal-mus-alternativa",
+    "item": "temporal-mus",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo ocupa la fosa temporal y converge hacia la apófisis coronoides?",
+    "answer": "Músculo temporal",
+    "options": [
+      "Músculo temporal",
+      "Músculo pterigoideo medial",
+      "Músculo pterigoideo lateral",
+      "Músculo masetero"
+    ]
+  },
+  {
+    "id": "temporal-mus-escrita",
+    "item": "temporal-mus",
+    "type": "escrita",
+    "prompt": "¿Qué músculo ocupa la fosa temporal y converge hacia la apófisis coronoides?"
+  },
+  {
+    "id": "masetero-alternativa",
+    "item": "masetero",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo masticatorio va desde el arco cigomático a la cara lateral de la rama y del ángulo mandibulares?",
+    "answer": "Músculo masetero",
+    "options": [
+      "Músculo masetero",
+      "Músculo pterigoideo medial",
+      "Músculo temporal",
+      "Músculo pterigoideo lateral"
+    ]
+  },
+  {
+    "id": "masetero-escrita",
+    "item": "masetero",
+    "type": "escrita",
+    "prompt": "¿Qué músculo masticatorio va desde el arco cigomático a la cara lateral de la rama y del ángulo mandibulares?"
+  },
+  {
+    "id": "pterigoideo-lat-alternativa",
+    "item": "pterigoideo-lat",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo masticatorio posee dos cabezas próximas al cuello mandibular y a la articulación temporomandibular?",
+    "answer": "Músculo pterigoideo lateral",
+    "options": [
+      "Músculo pterigoideo lateral",
+      "Músculo pterigoideo medial",
+      "Músculo masetero",
+      "Músculo temporal"
+    ]
+  },
+  {
+    "id": "pterigoideo-lat-escrita",
+    "item": "pterigoideo-lat",
+    "type": "escrita",
+    "prompt": "¿Qué músculo masticatorio posee dos cabezas próximas al cuello mandibular y a la articulación temporomandibular?"
+  },
+  {
+    "id": "pterigoideo-med-alternativa",
+    "item": "pterigoideo-med",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo masticatorio se inserta en la cara interna del ángulo mandibular?",
+    "answer": "Músculo pterigoideo medial",
+    "options": [
+      "Músculo pterigoideo medial",
+      "Músculo masetero",
+      "Músculo temporal",
+      "Músculo pterigoideo lateral"
+    ]
+  },
+  {
+    "id": "pterigoideo-med-escrita",
+    "item": "pterigoideo-med",
+    "type": "escrita",
+    "prompt": "¿Qué músculo masticatorio se inserta en la cara interna del ángulo mandibular?"
+  },
+  {
+    "id": "orbicular-ojo-alternativa",
+    "item": "orbicular-ojo",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo rodea la órbita y permite cerrar los párpados?",
+    "answer": "Músculo orbicular del ojo",
+    "options": [
+      "Músculo orbicular del ojo",
+      "Músculo mentoniano",
+      "Músculo elevador del ángulo de la boca",
+      "Músculo elevador del labio superior"
+    ]
+  },
+  {
+    "id": "orbicular-palpebral-alternativa",
+    "item": "orbicular-palpebral",
+    "type": "alternativa",
+    "prompt": "¿Qué parte del orbicular del ojo participa en el cierre suave y el parpadeo?",
+    "answer": "Porción palpebral del orbicular del ojo",
+    "options": [
+      "Porción palpebral del orbicular del ojo",
+      "Músculo risorio",
+      "Músculo mentoniano",
+      "Músculo buccinador"
+    ]
+  },
+  {
+    "id": "orbicular-palpebral-escrita",
+    "item": "orbicular-palpebral",
+    "type": "escrita",
+    "prompt": "¿Qué parte del orbicular del ojo participa en el cierre suave y el parpadeo?"
+  },
+  {
+    "id": "procer-alternativa",
+    "item": "procer",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo cercano a la raíz nasal desciende la piel medial de las cejas y forma pliegues transversales?",
+    "answer": "Músculo prócer",
+    "options": [
+      "Músculo prócer",
+      "Músculo platisma",
+      "Músculo nasal",
+      "Músculo esternocleidomastoideo"
+    ]
+  },
+  {
+    "id": "nasal-alternativa",
+    "item": "nasal",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo facial tiene una porción transversa compresora y una porción alar dilatadora?",
+    "answer": "Músculo nasal",
+    "options": [
+      "Músculo nasal",
+      "Ala de la nariz",
+      "Músculo esternocleidomastoideo",
+      "Músculo cigomático mayor"
+    ]
+  },
+  {
+    "id": "nasal-escrita",
+    "item": "nasal",
+    "type": "escrita",
+    "prompt": "¿Qué músculo facial tiene una porción transversa compresora y una porción alar dilatadora?"
+  },
+  {
+    "id": "elevador-angulo-alternativa",
+    "item": "elevador-angulo",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo profundo nace en la fosa canina y eleva la comisura labial?",
+    "answer": "Músculo elevador del ángulo de la boca",
+    "options": [
+      "Músculo elevador del ángulo de la boca",
+      "Músculo orbicular de la boca",
+      "Ala de la nariz",
+      "Músculo nasal"
+    ]
+  },
+  {
+    "id": "ala-nariz-alternativa",
+    "item": "ala-nariz",
+    "type": "alternativa",
+    "prompt": "¿Qué reparo superficial delimita lateralmente cada narina?",
+    "answer": "Ala de la nariz",
+    "options": [
+      "Ala de la nariz",
+      "Músculo mentoniano",
+      "Músculo elevador del labio superior y del ala de la nariz",
+      "Músculo buccinador"
+    ]
+  },
+  {
+    "id": "ala-nariz-escrita",
+    "item": "ala-nariz",
+    "type": "escrita",
+    "prompt": "¿Qué reparo superficial delimita lateralmente cada narina?"
+  },
+  {
+    "id": "elevador-labio-ala-alternativa",
+    "item": "elevador-labio-ala",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo desciende al lado de la nariz y puede elevar el labio superior mientras dilata la narina?",
+    "answer": "Músculo elevador del labio superior y del ala de la nariz",
+    "options": [
+      "Músculo elevador del labio superior y del ala de la nariz",
+      "Músculo elevador del labio superior",
+      "Músculo cigomático mayor",
+      "Músculo elevador del ángulo de la boca"
+    ]
+  },
+  {
+    "id": "elevador-labio-alternativa",
+    "item": "elevador-labio",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo desciende desde el borde infraorbitario para elevar el labio superior?",
+    "answer": "Músculo elevador del labio superior",
+    "options": [
+      "Músculo elevador del labio superior",
+      "Músculo depresor del ángulo de la boca",
+      "Músculo risorio",
+      "Músculo orbicular de la boca"
+    ]
+  },
+  {
+    "id": "elevador-labio-escrita",
+    "item": "elevador-labio",
+    "type": "escrita",
+    "prompt": "¿Qué músculo desciende desde el borde infraorbitario para elevar el labio superior?"
+  },
+  {
+    "id": "cigomatico-mayor-alternativa",
+    "item": "cigomatico-mayor",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo va del cigomático a la comisura y la desplaza superolateralmente al sonreír?",
+    "answer": "Músculo cigomático mayor",
+    "options": [
+      "Músculo cigomático mayor",
+      "Músculo esternocleidomastoideo",
+      "Músculo buccinador",
+      "Músculo platisma"
+    ]
+  },
+  {
+    "id": "cigomatico-menor-alternativa",
+    "item": "cigomatico-menor",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo llega desde el cigomático al labio superior y tiene un trayecto más medial que el que termina en la comisura?",
+    "answer": "Músculo cigomático menor",
+    "options": [
+      "Músculo cigomático menor",
+      "Músculo depresor del labio inferior",
+      "Músculo elevador del labio superior",
+      "Músculo depresor del ángulo de la boca"
+    ]
+  },
+  {
+    "id": "cigomatico-menor-escrita",
+    "item": "cigomatico-menor",
+    "type": "escrita",
+    "prompt": "¿Qué músculo llega desde el cigomático al labio superior y tiene un trayecto más medial que el que termina en la comisura?"
+  },
+  {
+    "id": "buccinador-alternativa",
+    "item": "buccinador",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo comprime la mejilla contra los dientes para mantener el bolo entre las arcadas?",
+    "answer": "Músculo buccinador",
+    "options": [
+      "Músculo buccinador",
+      "Músculo elevador del labio superior",
+      "Músculo mentoniano",
+      "Músculo orbicular del ojo"
+    ]
+  },
+  {
+    "id": "orbicular-boca-alternativa",
+    "item": "orbicular-boca",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo rodea y cierra la abertura oral?",
+    "answer": "Músculo orbicular de la boca",
+    "options": [
+      "Músculo orbicular de la boca",
+      "Músculo cigomático mayor",
+      "Músculo milohioideo",
+      "Músculo nasal"
+    ]
+  },
+  {
+    "id": "orbicular-boca-escrita",
+    "item": "orbicular-boca",
+    "type": "escrita",
+    "prompt": "¿Qué músculo rodea y cierra la abertura oral?"
+  },
+  {
+    "id": "risorio-alternativa",
+    "item": "risorio",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo tracciona lateralmente la comisura con un trayecto casi horizontal?",
+    "answer": "Músculo risorio",
+    "options": [
+      "Músculo risorio",
+      "Músculo mentoniano",
+      "Músculo cigomático mayor",
+      "Músculo elevador del labio superior y del ala de la nariz"
+    ]
+  },
+  {
+    "id": "depresor-angulo-alternativa",
+    "item": "depresor-angulo",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo desciende la comisura labial?",
+    "answer": "Músculo depresor del ángulo de la boca",
+    "options": [
+      "Músculo depresor del ángulo de la boca",
+      "Músculo depresor del labio inferior",
+      "Músculo cigomático mayor",
+      "Músculo mentoniano"
+    ]
+  },
+  {
+    "id": "depresor-angulo-escrita",
+    "item": "depresor-angulo",
+    "type": "escrita",
+    "prompt": "¿Qué músculo desciende la comisura labial?"
+  },
+  {
+    "id": "depresor-labio-alternativa",
+    "item": "depresor-labio",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo deprime el labio inferior y se ubica medial al depresor de la comisura?",
+    "answer": "Músculo depresor del labio inferior",
+    "options": [
+      "Músculo depresor del labio inferior",
+      "Músculo risorio",
+      "Músculo orbicular del ojo",
+      "Músculo mentoniano"
+    ]
+  },
+  {
+    "id": "mentoniano-alternativa",
+    "item": "mentoniano",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo eleva la piel del mentón y ayuda a protruir el labio inferior?",
+    "answer": "Músculo mentoniano",
+    "options": [
+      "Músculo mentoniano",
+      "Músculo cigomático mayor",
+      "Músculo nasal",
+      "Músculo elevador del labio superior y del ala de la nariz"
+    ]
+  },
+  {
+    "id": "mentoniano-escrita",
+    "item": "mentoniano",
+    "type": "escrita",
+    "prompt": "¿Qué músculo eleva la piel del mentón y ayuda a protruir el labio inferior?"
+  },
+  {
+    "id": "platisma-alternativa",
+    "item": "platisma",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo se presenta como una lámina subcutánea amplia que tensa la piel del cuello?",
+    "answer": "Músculo platisma",
+    "options": [
+      "Músculo platisma",
+      "Músculo orbicular del ojo",
+      "Músculo elevador del labio superior y del ala de la nariz",
+      "Músculo milohioideo"
+    ]
+  },
+  {
+    "id": "digastrico-alternativa",
+    "item": "digastrico",
+    "type": "alternativa",
+    "prompt": "¿Qué suprahioideo posee dos vientres unidos por un tendón intermedio y con distinta inervación?",
+    "answer": "Músculo digástrico",
+    "options": [
+      "Músculo digástrico",
+      "Músculo prócer",
+      "Porción palpebral del orbicular del ojo",
+      "Músculo orbicular del ojo"
+    ]
+  },
+  {
+    "id": "digastrico-escrita",
+    "item": "digastrico",
+    "type": "escrita",
+    "prompt": "¿Qué suprahioideo posee dos vientres unidos por un tendón intermedio y con distinta inervación?"
+  },
+  {
+    "id": "milohioideo-mus-alternativa",
+    "item": "milohioideo-mus",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo forma el piso muscular de la boca junto con su homólogo del lado opuesto?",
+    "answer": "Músculo milohioideo",
+    "options": [
+      "Músculo milohioideo",
+      "Músculo depresor del ángulo de la boca",
+      "Músculo buccinador",
+      "Ala de la nariz"
+    ]
+  },
+  {
+    "id": "ecm-alternativa",
+    "item": "ecm",
+    "type": "alternativa",
+    "prompt": "¿Qué músculo conecta manubrio y clavícula medial con la región mastoidea y rota la cara al lado opuesto?",
+    "answer": "Músculo esternocleidomastoideo",
+    "options": [
+      "Músculo esternocleidomastoideo",
+      "Músculo prócer",
+      "Músculo depresor del ángulo de la boca",
+      "Músculo depresor del labio inferior"
+    ]
+  },
+  {
+    "id": "ecm-escrita",
+    "item": "ecm",
+    "type": "escrita",
+    "prompt": "¿Qué músculo conecta manubrio y clavícula medial con la región mastoidea y rota la cara al lado opuesto?"
+  },
+  {
+    "id": "trigemino-alternativa",
+    "item": "trigemino",
+    "type": "alternativa",
+    "prompt": "¿Qué par craneal tiene las divisiones oftálmica, maxilar y mandibular?",
+    "answer": "Nervio trigémino (V)",
+    "options": [
+      "Nervio trigémino (V)",
+      "Nervio maxilar (V2)",
+      "Nervio alveolar inferior",
+      "Nervio óptico (II)"
+    ]
+  },
+  {
+    "id": "oftalmico-alternativa",
+    "item": "oftalmico",
+    "type": "alternativa",
+    "prompt": "¿Qué división del trigémino pasa por la fisura orbitaria superior?",
+    "answer": "Nervio oftálmico (V1)",
+    "options": [
+      "Nervio oftálmico (V1)",
+      "Nervio olfatorio (I)",
+      "Nervio lingual",
+      "Nervio petroso profundo"
+    ]
+  },
+  {
+    "id": "oftalmico-escrita",
+    "item": "oftalmico",
+    "type": "escrita",
+    "prompt": "¿Qué división del trigémino pasa por la fisura orbitaria superior?"
+  },
+  {
+    "id": "nasociliar-alternativa",
+    "item": "nasociliar",
+    "type": "alternativa",
+    "prompt": "¿Qué rama de V1 cruza hacia la pared medial de la órbita y participa en la sensibilidad corneal?",
+    "answer": "Nervio nasociliar",
+    "options": [
+      "Nervio nasociliar",
+      "Nervio petroso menor",
+      "Nervio lagrimal",
+      "Bulbo raquídeo"
+    ]
+  },
+  {
+    "id": "frontal-ner-alternativa",
+    "item": "frontal-ner",
+    "type": "alternativa",
+    "prompt": "¿Qué rama de V1 discurre bajo el techo orbitario y se divide en supraorbitario y supratroclear?",
+    "answer": "Nervio frontal",
+    "options": [
+      "Nervio frontal",
+      "Nervio oculomotor (III)",
+      "Nervio alveolar inferior",
+      "Nervio accesorio (XI)"
+    ]
+  },
+  {
+    "id": "frontal-ner-escrita",
+    "item": "frontal-ner",
+    "type": "escrita",
+    "prompt": "¿Qué rama de V1 discurre bajo el techo orbitario y se divide en supraorbitario y supratroclear?"
+  },
+  {
+    "id": "lagrimal-ner-alternativa",
+    "item": "lagrimal-ner",
+    "type": "alternativa",
+    "prompt": "¿Qué rama de V1 discurre lateralmente hacia la glándula secretora de las lágrimas?",
+    "answer": "Nervio lagrimal",
+    "options": [
+      "Nervio lagrimal",
+      "Ramo meníngeo del nervio mandibular",
+      "Nervio alveolar superior posterior",
+      "Nervio facial (VII)"
+    ]
+  },
+  {
+    "id": "maxilar-ner-alternativa",
+    "item": "maxilar-ner",
+    "type": "alternativa",
+    "prompt": "¿Qué división del trigémino atraviesa el foramen redondo?",
+    "answer": "Nervio maxilar (V2)",
+    "options": [
+      "Nervio maxilar (V2)",
+      "Nervio nasociliar",
+      "Nervio vago (X)",
+      "Nervio óptico (II)"
+    ]
+  },
+  {
+    "id": "maxilar-ner-escrita",
+    "item": "maxilar-ner",
+    "type": "escrita",
+    "prompt": "¿Qué división del trigémino atraviesa el foramen redondo?"
+  },
+  {
+    "id": "infraorbitario-alternativa",
+    "item": "infraorbitario",
+    "type": "alternativa",
+    "prompt": "¿Qué continuación de V2 recorre el piso de la órbita y emerge por debajo del borde orbitario?",
+    "answer": "Nervio infraorbitario",
+    "options": [
+      "Nervio infraorbitario",
+      "Ramo meníngeo del nervio mandibular",
+      "Nervio oftálmico (V1)",
+      "Nervio nasociliar"
+    ]
+  },
+  {
+    "id": "alveolar-post-sup-ner-alternativa",
+    "item": "alveolar-post-sup-ner",
+    "type": "alternativa",
+    "prompt": "¿Qué rama de V2 alcanza la tuberosidad maxilar y da sensibilidad a gran parte de los molares superiores?",
+    "answer": "Nervio alveolar superior posterior",
+    "options": [
+      "Nervio alveolar superior posterior",
+      "Nervio vestibulococlear (VIII)",
+      "Fibras simpáticas orbitarias",
+      "Ramo meníngeo del nervio mandibular"
+    ]
+  },
+  {
+    "id": "alveolar-post-sup-ner-escrita",
+    "item": "alveolar-post-sup-ner",
+    "type": "escrita",
+    "prompt": "¿Qué rama de V2 alcanza la tuberosidad maxilar y da sensibilidad a gran parte de los molares superiores?"
+  },
+  {
+    "id": "mandibular-ner-alternativa",
+    "item": "mandibular-ner",
+    "type": "alternativa",
+    "prompt": "¿Cuál es la división mixta del trigémino que emerge por el foramen oval?",
+    "answer": "Nervio mandibular (V3)",
+    "options": [
+      "Nervio mandibular (V3)",
+      "Nervio maxilar (V2)",
+      "Nervio infraorbitario",
+      "Nervio trigémino (V)"
+    ]
+  },
+  {
+    "id": "lingual-alternativa",
+    "item": "lingual",
+    "type": "alternativa",
+    "prompt": "¿Qué rama de V3 aporta sensibilidad general a los dos tercios anteriores de la lengua?",
+    "answer": "Nervio lingual",
+    "options": [
+      "Nervio lingual",
+      "Nervio vago (X)",
+      "Nervio alveolar inferior",
+      "Nervio nasociliar"
+    ]
+  },
+  {
+    "id": "lingual-escrita",
+    "item": "lingual",
+    "type": "escrita",
+    "prompt": "¿Qué rama de V3 aporta sensibilidad general a los dos tercios anteriores de la lengua?"
+  },
+  {
+    "id": "alveolar-inf-ner-alternativa",
+    "item": "alveolar-inf-ner",
+    "type": "alternativa",
+    "prompt": "¿Qué nervio da la rama milohioidea antes de ingresar al foramen mandibular?",
+    "answer": "Nervio alveolar inferior",
+    "options": [
+      "Nervio alveolar inferior",
+      "Nervio petroso profundo",
+      "Nervio troclear (IV)",
+      "Nervio lagrimal"
+    ]
+  },
+  {
+    "id": "auriculotemporal-alternativa",
+    "item": "auriculotemporal",
+    "type": "alternativa",
+    "prompt": "¿Qué rama de V3 suele rodear con dos raíces la arteria meníngea media?",
+    "answer": "Nervio auriculotemporal",
+    "options": [
+      "Nervio auriculotemporal",
+      "Nervio abducens (VI)",
+      "Nervio maxilar (V2)",
+      "Plexo simpático carotídeo interno"
+    ]
+  },
+  {
+    "id": "auriculotemporal-escrita",
+    "item": "auriculotemporal",
+    "type": "escrita",
+    "prompt": "¿Qué rama de V3 suele rodear con dos raíces la arteria meníngea media?"
+  },
+  {
+    "id": "milohioideo-ner-alternativa",
+    "item": "milohioideo-ner",
+    "type": "alternativa",
+    "prompt": "¿Qué ramo del alveolar inferior inerva también el vientre anterior del digástrico?",
+    "answer": "Nervio milohioideo",
+    "options": [
+      "Nervio milohioideo",
+      "Nervio óptico (II)",
+      "Nervio mandibular (V3)",
+      "Nervio infraorbitario"
+    ]
+  },
+  {
+    "id": "olfatorio-alternativa",
+    "item": "olfatorio",
+    "type": "alternativa",
+    "prompt": "¿Qué par craneal está representado por los filetes que cruzan la lámina cribosa?",
+    "answer": "Nervio olfatorio (I)",
+    "options": [
+      "Nervio olfatorio (I)",
+      "Plexo simpático carotídeo interno",
+      "Nervio maxilar (V2)",
+      "Ramo meníngeo del nervio mandibular"
+    ]
+  },
+  {
+    "id": "olfatorio-escrita",
+    "item": "olfatorio",
+    "type": "escrita",
+    "prompt": "¿Qué par craneal está representado por los filetes que cruzan la lámina cribosa?"
+  },
+  {
+    "id": "optico-alternativa",
+    "item": "optico",
+    "type": "alternativa",
+    "prompt": "¿Qué par craneal acompaña a la arteria oftálmica en el conducto óptico?",
+    "answer": "Nervio óptico (II)",
+    "options": [
+      "Nervio óptico (II)",
+      "Nervio hipogloso (XII)",
+      "Nervio vestibulococlear (VIII)",
+      "Nervio glosofaríngeo (IX)"
+    ]
+  },
+  {
+    "id": "oculomotor-alternativa",
+    "item": "oculomotor",
+    "type": "alternativa",
+    "prompt": "¿Qué par craneal que atraviesa la fisura orbitaria superior inerva la mayoría de los músculos extraoculares?",
+    "answer": "Nervio oculomotor (III)",
+    "options": [
+      "Nervio oculomotor (III)",
+      "Nervio facial (VII)",
+      "Nervio petroso profundo",
+      "Nervio vestibulococlear (VIII)"
+    ]
+  },
+  {
+    "id": "oculomotor-escrita",
+    "item": "oculomotor",
+    "type": "escrita",
+    "prompt": "¿Qué par craneal que atraviesa la fisura orbitaria superior inerva la mayoría de los músculos extraoculares?"
+  },
+  {
+    "id": "troclear-alternativa",
+    "item": "troclear",
+    "type": "alternativa",
+    "prompt": "¿Qué par craneal que atraviesa la fisura orbitaria superior inerva el oblicuo superior?",
+    "answer": "Nervio troclear (IV)",
+    "options": [
+      "Nervio troclear (IV)",
+      "Nervio vago (X)",
+      "Nervio auriculotemporal",
+      "Plexo simpático carotídeo interno"
+    ]
+  },
+  {
+    "id": "abducens-alternativa",
+    "item": "abducens",
+    "type": "alternativa",
+    "prompt": "¿Qué par craneal que atraviesa la fisura orbitaria superior inerva el recto lateral?",
+    "answer": "Nervio abducens (VI)",
+    "options": [
+      "Nervio abducens (VI)",
+      "Nervio milohioideo",
+      "Nervio lagrimal",
+      "Bulbo raquídeo"
+    ]
+  },
+  {
+    "id": "abducens-escrita",
+    "item": "abducens",
+    "type": "escrita",
+    "prompt": "¿Qué par craneal que atraviesa la fisura orbitaria superior inerva el recto lateral?"
+  },
+  {
+    "id": "simpaticas-orbita-alternativa",
+    "item": "simpaticas-orbita",
+    "type": "alternativa",
+    "prompt": "¿Qué fibras autonómicas orbitarias pueden asociarse con nervios y vasos de la fisura orbitaria superior?",
+    "answer": "Fibras simpáticas orbitarias",
+    "options": [
+      "Fibras simpáticas orbitarias",
+      "Nervio vago (X)",
+      "Nervio maxilar (V2)",
+      "Nervio facial (VII)"
+    ]
+  },
+  {
+    "id": "meningeo-v3-alternativa",
+    "item": "meningeo-v3",
+    "type": "alternativa",
+    "prompt": "¿Qué ramo recurrente de V3 reingresa al cráneo por el foramen espinoso?",
+    "answer": "Ramo meníngeo del nervio mandibular",
+    "options": [
+      "Ramo meníngeo del nervio mandibular",
+      "Nervio frontal",
+      "Bulbo raquídeo",
+      "Nervio olfatorio (I)"
+    ]
+  },
+  {
+    "id": "meningeo-v3-escrita",
+    "item": "meningeo-v3",
+    "type": "escrita",
+    "prompt": "¿Qué ramo recurrente de V3 reingresa al cráneo por el foramen espinoso?"
+  },
+  {
+    "id": "facial-ner-alternativa",
+    "item": "facial-ner",
+    "type": "alternativa",
+    "prompt": "¿Qué nervio motor de la expresión facial recorre primero el meato acústico interno?",
+    "answer": "Nervio facial (VII)",
+    "options": [
+      "Nervio facial (VII)",
+      "Nervio oftálmico (V1)",
+      "Nervio milohioideo",
+      "Nervio petroso menor"
+    ]
+  },
+  {
+    "id": "vestibulococlear-alternativa",
+    "item": "vestibulococlear",
+    "type": "alternativa",
+    "prompt": "¿Qué par craneal del meato acústico interno lleva información sobre audición y equilibrio?",
+    "answer": "Nervio vestibulococlear (VIII)",
+    "options": [
+      "Nervio vestibulococlear (VIII)",
+      "Nervio oftálmico (V1)",
+      "Fibras simpáticas orbitarias",
+      "Nervio maxilar (V2)"
+    ]
+  },
+  {
+    "id": "vestibulococlear-escrita",
+    "item": "vestibulococlear",
+    "type": "escrita",
+    "prompt": "¿Qué par craneal del meato acústico interno lleva información sobre audición y equilibrio?"
+  },
+  {
+    "id": "glosofaringeo-alternativa",
+    "item": "glosofaringeo",
+    "type": "alternativa",
+    "prompt": "¿Qué par craneal sale por el foramen yugular y participa en el gusto del tercio posterior de la lengua?",
+    "answer": "Nervio glosofaríngeo (IX)",
+    "options": [
+      "Nervio glosofaríngeo (IX)",
+      "Nervio oftálmico (V1)",
+      "Nervio infraorbitario",
+      "Nervio vestibulococlear (VIII)"
+    ]
+  },
+  {
+    "id": "vago-alternativa",
+    "item": "vago",
+    "type": "alternativa",
+    "prompt": "¿Qué par craneal sale por el foramen yugular, participa en la función laríngea y aporta fibras parasimpáticas a vísceras torácicas y abdominales?",
+    "answer": "Nervio vago (X)",
+    "options": [
+      "Nervio vago (X)",
+      "Bulbo raquídeo",
+      "Nervio auriculotemporal",
+      "Nervio petroso menor"
+    ]
+  },
+  {
+    "id": "vago-escrita",
+    "item": "vago",
+    "type": "escrita",
+    "prompt": "¿Qué par craneal sale por el foramen yugular, participa en la función laríngea y aporta fibras parasimpáticas a vísceras torácicas y abdominales?"
+  },
+  {
+    "id": "accesorio-alternativa",
+    "item": "accesorio",
+    "type": "alternativa",
+    "prompt": "¿Qué par craneal inerva el esternocleidomastoideo y el trapecio?",
+    "answer": "Nervio accesorio (XI)",
+    "options": [
+      "Nervio accesorio (XI)",
+      "Nervio vestibulococlear (VIII)",
+      "Nervio frontal",
+      "Nervio olfatorio (I)"
+    ]
+  },
+  {
+    "id": "hipogloso-alternativa",
+    "item": "hipogloso",
+    "type": "alternativa",
+    "prompt": "¿Qué par craneal emerge por un canal del occipital y aporta la mayor parte de la inervación motora lingual?",
+    "answer": "Nervio hipogloso (XII)",
+    "options": [
+      "Nervio hipogloso (XII)",
+      "Nervio auriculotemporal",
+      "Nervio lagrimal",
+      "Nervio alveolar inferior"
+    ]
+  },
+  {
+    "id": "hipogloso-escrita",
+    "item": "hipogloso",
+    "type": "escrita",
+    "prompt": "¿Qué par craneal emerge por un canal del occipital y aporta la mayor parte de la inervación motora lingual?"
+  },
+  {
+    "id": "petroso-menor-alternativa",
+    "item": "petroso-menor",
+    "type": "alternativa",
+    "prompt": "¿Qué nervio conduce fibras parasimpáticas asociadas a IX hacia el ganglio ótico y tiene una vía de salida variable de la fosa media?",
+    "answer": "Nervio petroso menor",
+    "options": [
+      "Nervio petroso menor",
+      "Nervio alveolar superior posterior",
+      "Ramo meníngeo del nervio mandibular",
+      "Nervio milohioideo"
+    ]
+  },
+  {
+    "id": "petroso-mayor-alternativa",
+    "item": "petroso-mayor",
+    "type": "alternativa",
+    "prompt": "¿Qué nervio procedente de VII se une al petroso profundo cerca del foramen lacerum?",
+    "answer": "Nervio petroso mayor",
+    "options": [
+      "Nervio petroso mayor",
+      "Nervio vestibulococlear (VIII)",
+      "Nervio oculomotor (III)",
+      "Fibras simpáticas orbitarias"
+    ]
+  },
+  {
+    "id": "petroso-mayor-escrita",
+    "item": "petroso-mayor",
+    "type": "escrita",
+    "prompt": "¿Qué nervio procedente de VII se une al petroso profundo cerca del foramen lacerum?"
+  },
+  {
+    "id": "petroso-profundo-alternativa",
+    "item": "petroso-profundo",
+    "type": "alternativa",
+    "prompt": "¿Qué ramo del plexo carotídeo simpático se une al petroso mayor cerca del foramen lacerum?",
+    "answer": "Nervio petroso profundo",
+    "options": [
+      "Nervio petroso profundo",
+      "Nervio vestibulococlear (VIII)",
+      "Ramo meníngeo del nervio mandibular",
+      "Nervio auriculotemporal"
+    ]
+  },
+  {
+    "id": "plexo-carotideo-alternativa",
+    "item": "plexo-carotideo",
+    "type": "alternativa",
+    "prompt": "¿Qué plexo autonómico acompaña a la carótida interna a través del peñasco?",
+    "answer": "Plexo simpático carotídeo interno",
+    "options": [
+      "Plexo simpático carotídeo interno",
+      "Nervio frontal",
+      "Nervio petroso mayor",
+      "Nervio alveolar inferior"
+    ]
+  },
+  {
+    "id": "plexo-carotideo-escrita",
+    "item": "plexo-carotideo",
+    "type": "escrita",
+    "prompt": "¿Qué plexo autonómico acompaña a la carótida interna a través del peñasco?"
+  },
+  {
+    "id": "bulbo-alternativa",
+    "item": "bulbo",
+    "type": "alternativa",
+    "prompt": "¿Qué porción inferior del tronco encefálico continúa con la médula cervical en la región del foramen magno?",
+    "answer": "Bulbo raquídeo",
+    "options": [
+      "Bulbo raquídeo",
+      "Nervio petroso profundo",
+      "Nervio petroso menor",
+      "Nervio troclear (IV)"
+    ]
+  },
+  {
+    "id": "cribosa-alternativa",
+    "item": "cribosa",
+    "type": "alternativa",
+    "prompt": "¿Por qué orificios del etmoides pasan los filetes de I?",
+    "answer": "Orificios de la lámina cribosa",
+    "options": [
+      "Orificios de la lámina cribosa",
+      "Foramen oval",
+      "Fisura orbitaria superior",
+      "Unión esfenopetrosa"
+    ]
+  },
+  {
+    "id": "cribosa-escrita",
+    "item": "cribosa",
+    "type": "escrita",
+    "prompt": "¿Por qué orificios del etmoides pasan los filetes de I?"
+  },
+  {
+    "id": "conducto-optico-alternativa",
+    "item": "conducto-optico",
+    "type": "alternativa",
+    "prompt": "¿Por qué conducto entran a la órbita el nervio óptico y la arteria oftálmica?",
+    "answer": "Conducto óptico",
+    "options": [
+      "Conducto óptico",
+      "Foramen magno",
+      "Meato acústico interno",
+      "Foramen yugular"
+    ]
+  },
+  {
+    "id": "conducto-optico-escrita",
+    "item": "conducto-optico",
+    "type": "escrita",
+    "prompt": "¿Por qué conducto entran a la órbita el nervio óptico y la arteria oftálmica?"
+  },
+  {
+    "id": "fisura-orbitaria-alternativa",
+    "item": "fisura-orbitaria",
+    "type": "alternativa",
+    "prompt": "¿Por qué abertura entran a la órbita III, IV, V1 y VI?",
+    "answer": "Fisura orbitaria superior",
+    "options": [
+      "Fisura orbitaria superior",
+      "Foramen yugular",
+      "Orificios de la lámina cribosa",
+      "Unión esfenopetrosa"
+    ]
+  },
+  {
+    "id": "fisura-orbitaria-escrita",
+    "item": "fisura-orbitaria",
+    "type": "escrita",
+    "prompt": "¿Por qué abertura entran a la órbita III, IV, V1 y VI?"
+  },
+  {
+    "id": "redondo-alternativa",
+    "item": "redondo",
+    "type": "alternativa",
+    "prompt": "¿Qué foramen comunica la fosa craneal media con la fosa pterigopalatina y da paso a V2?",
+    "answer": "Foramen redondo",
+    "options": [
+      "Foramen redondo",
+      "Foramen yugular",
+      "Unión esfenopetrosa",
+      "Meato acústico interno"
+    ]
+  },
+  {
+    "id": "redondo-escrita",
+    "item": "redondo",
+    "type": "escrita",
+    "prompt": "¿Qué foramen comunica la fosa craneal media con la fosa pterigopalatina y da paso a V2?"
+  },
+  {
+    "id": "oval-alternativa",
+    "item": "oval",
+    "type": "alternativa",
+    "prompt": "¿Qué abertura comunica la fosa craneal media con la infratemporal y da paso a V3?",
+    "answer": "Foramen oval",
+    "options": [
+      "Foramen oval",
+      "Meato acústico interno",
+      "Foramen yugular",
+      "Foramen lacerum"
+    ]
+  },
+  {
+    "id": "oval-escrita",
+    "item": "oval",
+    "type": "escrita",
+    "prompt": "¿Qué abertura comunica la fosa craneal media con la infratemporal y da paso a V3?"
+  },
+  {
+    "id": "espinoso-alternativa",
+    "item": "espinoso",
+    "type": "alternativa",
+    "prompt": "¿Qué abertura situada posterolateral al oval transmite los vasos meníngeos medios?",
+    "answer": "Foramen espinoso",
+    "options": [
+      "Foramen espinoso",
+      "Foramen redondo",
+      "Canal del hipogloso",
+      "Foramen yugular"
+    ]
+  },
+  {
+    "id": "espinoso-escrita",
+    "item": "espinoso",
+    "type": "escrita",
+    "prompt": "¿Qué abertura situada posterolateral al oval transmite los vasos meníngeos medios?"
+  },
+  {
+    "id": "meato-alternativa",
+    "item": "meato",
+    "type": "alternativa",
+    "prompt": "¿Por qué abertura petrosa pasan juntos VII y VIII?",
+    "answer": "Meato acústico interno",
+    "options": [
+      "Meato acústico interno",
+      "Unión esfenopetrosa",
+      "Foramen espinoso",
+      "Fisura orbitaria superior"
+    ]
+  },
+  {
+    "id": "meato-escrita",
+    "item": "meato",
+    "type": "escrita",
+    "prompt": "¿Por qué abertura petrosa pasan juntos VII y VIII?"
+  },
+  {
+    "id": "foramen-yugular-alternativa",
+    "item": "foramen-yugular",
+    "type": "alternativa",
+    "prompt": "¿Por qué abertura salen IX, X y XI y se continúa el drenaje del seno sigmoideo?",
+    "answer": "Foramen yugular",
+    "options": [
+      "Foramen yugular",
+      "Foramen espinoso",
+      "Foramen magno",
+      "Orificios de la lámina cribosa"
+    ]
+  },
+  {
+    "id": "foramen-yugular-escrita",
+    "item": "foramen-yugular",
+    "type": "escrita",
+    "prompt": "¿Por qué abertura salen IX, X y XI y se continúa el drenaje del seno sigmoideo?"
+  },
+  {
+    "id": "canal-hipogloso-alternativa",
+    "item": "canal-hipogloso",
+    "type": "alternativa",
+    "prompt": "¿Por qué canal óseo transcurre el XII par?",
+    "answer": "Canal del hipogloso",
+    "options": [
+      "Canal del hipogloso",
+      "Conducto carotídeo",
+      "Conducto óptico",
+      "Foramen oval"
+    ]
+  },
+  {
+    "id": "canal-hipogloso-escrita",
+    "item": "canal-hipogloso",
+    "type": "escrita",
+    "prompt": "¿Por qué canal óseo transcurre el XII par?"
+  },
+  {
+    "id": "esfenopetrosa-alternativa",
+    "item": "esfenopetrosa",
+    "type": "alternativa",
+    "prompt": "¿Qué unión ósea se reconoce como una vía posible, entre varias, del nervio petroso menor?",
+    "answer": "Unión esfenopetrosa",
+    "options": [
+      "Unión esfenopetrosa",
+      "Conducto óptico",
+      "Foramen redondo",
+      "Fisura orbitaria superior"
+    ]
+  },
+  {
+    "id": "esfenopetrosa-escrita",
+    "item": "esfenopetrosa",
+    "type": "escrita",
+    "prompt": "¿Qué unión ósea se reconoce como una vía posible, entre varias, del nervio petroso menor?"
+  },
+  {
+    "id": "lacerum-alternativa",
+    "item": "lacerum",
+    "type": "alternativa",
+    "prompt": "¿Qué abertura está ocupada principalmente por fibrocartílago en vida y se relaciona por arriba con los nervios petrosos y el paso de la carótida interna?",
+    "answer": "Foramen lacerum",
+    "options": [
+      "Foramen lacerum",
+      "Conducto carotídeo",
+      "Canal del hipogloso",
+      "Fisura orbitaria superior"
+    ]
+  },
+  {
+    "id": "lacerum-escrita",
+    "item": "lacerum",
+    "type": "escrita",
+    "prompt": "¿Qué abertura está ocupada principalmente por fibrocartílago en vida y se relaciona por arriba con los nervios petrosos y el paso de la carótida interna?"
+  },
+  {
+    "id": "conducto-carotideo-alternativa",
+    "item": "conducto-carotideo",
+    "type": "alternativa",
+    "prompt": "¿Qué conducto recorre la carótida interna para entrar al peñasco del temporal?",
+    "answer": "Conducto carotídeo",
+    "options": [
+      "Conducto carotídeo",
+      "Conducto óptico",
+      "Orificios de la lámina cribosa",
+      "Foramen redondo"
+    ]
+  },
+  {
+    "id": "conducto-carotideo-escrita",
+    "item": "conducto-carotideo",
+    "type": "escrita",
+    "prompt": "¿Qué conducto recorre la carótida interna para entrar al peñasco del temporal?"
+  },
+  {
+    "id": "magno-alternativa",
+    "item": "magno",
+    "type": "alternativa",
+    "prompt": "¿Por qué abertura se comunica la fosa craneal posterior con el canal vertebral?",
+    "answer": "Foramen magno",
+    "options": [
+      "Foramen magno",
+      "Fisura orbitaria superior",
+      "Orificios de la lámina cribosa",
+      "Conducto óptico"
+    ]
+  },
+  {
+    "id": "magno-escrita",
+    "item": "magno",
+    "type": "escrita",
+    "prompt": "¿Por qué abertura se comunica la fosa craneal posterior con el canal vertebral?"
+  },
+  {
+    "id": "arco-cigomatico-alternativa",
+    "item": "arco-cigomatico",
+    "type": "alternativa",
+    "prompt": "¿Qué puente óseo lateral se forma por apófisis del cigomático y temporal y sirve de origen al masetero?",
+    "answer": "Arco cigomático",
+    "options": [
+      "Arco cigomático",
+      "Ángulo de la mandíbula",
+      "Rama de la mandíbula",
+      "Fosa pterigopalatina"
+    ]
+  },
+  {
+    "id": "mandibula-alternativa",
+    "item": "mandibula",
+    "type": "alternativa",
+    "prompt": "¿Qué hueso facial móvil tiene un cuerpo y dos ramas ascendentes?",
+    "answer": "Mandíbula",
+    "options": [
+      "Mandíbula",
+      "Hueso hioides",
+      "Arco cigomático",
+      "Ángulo de la mandíbula"
+    ]
+  },
+  {
+    "id": "mandibula-escrita",
+    "item": "mandibula",
+    "type": "escrita",
+    "prompt": "¿Qué hueso facial móvil tiene un cuerpo y dos ramas ascendentes?"
+  },
+  {
+    "id": "rama-mandibular-alternativa",
+    "item": "rama-mandibular",
+    "type": "alternativa",
+    "prompt": "¿Qué parte ascendente de la mandíbula contiene las apófisis coronoides y condilar?",
+    "answer": "Rama de la mandíbula",
+    "options": [
+      "Rama de la mandíbula",
+      "Escotadura mandibular",
+      "Vértebras cervicales",
+      "Fosa pterigopalatina"
+    ]
+  },
+  {
+    "id": "angulo-mandibular-alternativa",
+    "item": "angulo-mandibular",
+    "type": "alternativa",
+    "prompt": "¿Qué región mandibular une el cuerpo con la rama?",
+    "answer": "Ángulo de la mandíbula",
+    "options": [
+      "Ángulo de la mandíbula",
+      "Arco cigomático",
+      "Huesos del cráneo",
+      "Rama de la mandíbula"
+    ]
+  },
+  {
+    "id": "angulo-mandibular-escrita",
+    "item": "angulo-mandibular",
+    "type": "escrita",
+    "prompt": "¿Qué región mandibular une el cuerpo con la rama?"
+  },
+  {
+    "id": "escotadura-mandibular-alternativa",
+    "item": "escotadura-mandibular",
+    "type": "alternativa",
+    "prompt": "¿Cómo se llama la concavidad entre las apófisis coronoides y condilar?",
+    "answer": "Escotadura mandibular",
+    "options": [
+      "Escotadura mandibular",
+      "Huesos del cráneo",
+      "Hueso hioides",
+      "Fosa pterigopalatina"
+    ]
+  },
+  {
+    "id": "fosa-infratemporal-alternativa",
+    "item": "fosa-infratemporal",
+    "type": "alternativa",
+    "prompt": "¿Qué fosa profunda, medial a la rama mandibular, contiene a los músculos pterigoideos y ramas de V3?",
+    "answer": "Fosa infratemporal",
+    "options": [
+      "Fosa infratemporal",
+      "Huesos del cráneo",
+      "Mandíbula",
+      "Fosa pterigopalatina"
+    ]
+  },
+  {
+    "id": "fosa-infratemporal-escrita",
+    "item": "fosa-infratemporal",
+    "type": "escrita",
+    "prompt": "¿Qué fosa profunda, medial a la rama mandibular, contiene a los músculos pterigoideos y ramas de V3?"
+  },
+  {
+    "id": "fosa-pterigopalatina-alternativa",
+    "item": "fosa-pterigopalatina",
+    "type": "alternativa",
+    "prompt": "¿Qué fosa pequeña está detrás del maxilar y recibe V2 a través del foramen redondo?",
+    "answer": "Fosa pterigopalatina",
+    "options": [
+      "Fosa pterigopalatina",
+      "Hueso hioides",
+      "Ángulo de la mandíbula",
+      "Rama de la mandíbula"
+    ]
+  },
+  {
+    "id": "cervicales-alternativa",
+    "item": "cervicales",
+    "type": "alternativa",
+    "prompt": "¿Qué grupo vertebral se ubica en el cuello por debajo del cráneo?",
+    "answer": "Vértebras cervicales",
+    "options": [
+      "Vértebras cervicales",
+      "Mandíbula",
+      "Ángulo de la mandíbula",
+      "Rama de la mandíbula"
+    ]
+  },
+  {
+    "id": "cervicales-escrita",
+    "item": "cervicales",
+    "type": "escrita",
+    "prompt": "¿Qué grupo vertebral se ubica en el cuello por debajo del cráneo?"
+  },
+  {
+    "id": "hioides-alternativa",
+    "item": "hioides",
+    "type": "alternativa",
+    "prompt": "¿Qué hueso del cuello anterior sirve de punto de unión para los suprahioideos?",
+    "answer": "Hueso hioides",
+    "options": [
+      "Hueso hioides",
+      "Vértebras cervicales",
+      "Fosa pterigopalatina",
+      "Huesos del cráneo"
+    ]
+  },
+  {
+    "id": "cara-inferior-cigomatico-mayor-visual",
+    "item": "cigomatico-mayor",
+    "type": "visual",
+    "plate": "cara-inferior",
+    "prompt": "Selecciona el punto que corresponde a Músculo cigomático mayor."
+  },
+  {
+    "id": "cara-inferior-cigomatico-mayor-rotulado",
+    "item": "cigomatico-mayor",
+    "type": "escrita",
+    "plate": "cara-inferior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-inferior-cigomatico-menor-visual",
+    "item": "cigomatico-menor",
+    "type": "visual",
+    "plate": "cara-inferior",
+    "prompt": "Selecciona el punto que corresponde a Músculo cigomático menor."
+  },
+  {
+    "id": "cara-inferior-cigomatico-menor-rotulado",
+    "item": "cigomatico-menor",
+    "type": "escrita",
+    "plate": "cara-inferior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-inferior-risorio-visual",
+    "item": "risorio",
+    "type": "visual",
+    "plate": "cara-inferior",
+    "prompt": "Selecciona el punto que corresponde a Músculo risorio."
+  },
+  {
+    "id": "cara-inferior-risorio-rotulado",
+    "item": "risorio",
+    "type": "escrita",
+    "plate": "cara-inferior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-inferior-orbicular-boca-visual",
+    "item": "orbicular-boca",
+    "type": "visual",
+    "plate": "cara-inferior",
+    "prompt": "Selecciona el punto que corresponde a Músculo orbicular de la boca."
+  },
+  {
+    "id": "cara-inferior-orbicular-boca-rotulado",
+    "item": "orbicular-boca",
+    "type": "escrita",
+    "plate": "cara-inferior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-inferior-depresor-angulo-visual",
+    "item": "depresor-angulo",
+    "type": "visual",
+    "plate": "cara-inferior",
+    "prompt": "Selecciona el punto que corresponde a Músculo depresor del ángulo de la boca."
+  },
+  {
+    "id": "cara-inferior-depresor-angulo-rotulado",
+    "item": "depresor-angulo",
+    "type": "escrita",
+    "plate": "cara-inferior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-inferior-depresor-labio-visual",
+    "item": "depresor-labio",
+    "type": "visual",
+    "plate": "cara-inferior",
+    "prompt": "Selecciona el punto que corresponde a Músculo depresor del labio inferior."
+  },
+  {
+    "id": "cara-inferior-depresor-labio-rotulado",
+    "item": "depresor-labio",
+    "type": "escrita",
+    "plate": "cara-inferior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-inferior-mentoniano-visual",
+    "item": "mentoniano",
+    "type": "visual",
+    "plate": "cara-inferior",
+    "prompt": "Selecciona el punto que corresponde a Músculo mentoniano."
+  },
+  {
+    "id": "cara-inferior-mentoniano-rotulado",
+    "item": "mentoniano",
+    "type": "escrita",
+    "plate": "cara-inferior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-profunda-elevador-angulo-visual",
+    "item": "elevador-angulo",
+    "type": "visual",
+    "plate": "cara-profunda",
+    "prompt": "Selecciona el punto que corresponde a Músculo elevador del ángulo de la boca."
+  },
+  {
+    "id": "cara-profunda-elevador-angulo-rotulado",
+    "item": "elevador-angulo",
+    "type": "escrita",
+    "plate": "cara-profunda",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-profunda-elevador-labio-visual",
+    "item": "elevador-labio",
+    "type": "visual",
+    "plate": "cara-profunda",
+    "prompt": "Selecciona el punto que corresponde a Músculo elevador del labio superior."
+  },
+  {
+    "id": "cara-profunda-elevador-labio-rotulado",
+    "item": "elevador-labio",
+    "type": "escrita",
+    "plate": "cara-profunda",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-profunda-cigomatico-mayor-visual",
+    "item": "cigomatico-mayor",
+    "type": "visual",
+    "plate": "cara-profunda",
+    "prompt": "Selecciona el punto que corresponde a Músculo cigomático mayor."
+  },
+  {
+    "id": "cara-profunda-cigomatico-mayor-rotulado",
+    "item": "cigomatico-mayor",
+    "type": "escrita",
+    "plate": "cara-profunda",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-profunda-depresor-angulo-visual",
+    "item": "depresor-angulo",
+    "type": "visual",
+    "plate": "cara-profunda",
+    "prompt": "Selecciona el punto que corresponde a Músculo depresor del ángulo de la boca."
+  },
+  {
+    "id": "cara-profunda-depresor-angulo-rotulado",
+    "item": "depresor-angulo",
+    "type": "escrita",
+    "plate": "cara-profunda",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-superior-orbicular-ojo-visual",
+    "item": "orbicular-ojo",
+    "type": "visual",
+    "plate": "cara-superior",
+    "prompt": "Selecciona el punto que corresponde a Músculo orbicular del ojo."
+  },
+  {
+    "id": "cara-superior-orbicular-ojo-rotulado",
+    "item": "orbicular-ojo",
+    "type": "escrita",
+    "plate": "cara-superior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-superior-orbicular-palpebral-visual",
+    "item": "orbicular-palpebral",
+    "type": "visual",
+    "plate": "cara-superior",
+    "prompt": "Selecciona el punto que corresponde a Porción palpebral del orbicular del ojo."
+  },
+  {
+    "id": "cara-superior-orbicular-palpebral-rotulado",
+    "item": "orbicular-palpebral",
+    "type": "escrita",
+    "plate": "cara-superior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-superior-procer-visual",
+    "item": "procer",
+    "type": "visual",
+    "plate": "cara-superior",
+    "prompt": "Selecciona el punto que corresponde a Músculo prócer."
+  },
+  {
+    "id": "cara-superior-procer-rotulado",
+    "item": "procer",
+    "type": "escrita",
+    "plate": "cara-superior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-superior-nasal-visual",
+    "item": "nasal",
+    "type": "visual",
+    "plate": "cara-superior",
+    "prompt": "Selecciona el punto que corresponde a Músculo nasal."
+  },
+  {
+    "id": "cara-superior-nasal-rotulado",
+    "item": "nasal",
+    "type": "escrita",
+    "plate": "cara-superior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-superior-elevador-labio-ala-visual",
+    "item": "elevador-labio-ala",
+    "type": "visual",
+    "plate": "cara-superior",
+    "prompt": "Selecciona el punto que corresponde a Músculo elevador del labio superior y del ala de la nariz."
+  },
+  {
+    "id": "cara-superior-elevador-labio-ala-rotulado",
+    "item": "elevador-labio-ala",
+    "type": "escrita",
+    "plate": "cara-superior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cara-superior-elevador-labio-visual",
+    "item": "elevador-labio",
+    "type": "visual",
+    "plate": "cara-superior",
+    "prompt": "Selecciona el punto que corresponde a Músculo elevador del labio superior."
+  },
+  {
+    "id": "cara-superior-elevador-labio-rotulado",
+    "item": "elevador-labio",
+    "type": "escrita",
+    "plate": "cara-superior",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cuello-ecm-visual",
+    "item": "ecm",
+    "type": "visual",
+    "plate": "cuello",
+    "prompt": "Selecciona el punto que corresponde a Músculo esternocleidomastoideo."
+  },
+  {
+    "id": "cuello-ecm-rotulado",
+    "item": "ecm",
+    "type": "escrita",
+    "plate": "cuello",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "cuello-platisma-visual",
+    "item": "platisma",
+    "type": "visual",
+    "plate": "cuello",
+    "prompt": "Selecciona el punto que corresponde a Músculo platisma."
+  },
+  {
+    "id": "cuello-platisma-rotulado",
+    "item": "platisma",
+    "type": "escrita",
+    "plate": "cuello",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "suprahioideos-digastrico-visual",
+    "item": "digastrico",
+    "type": "visual",
+    "plate": "suprahioideos",
+    "prompt": "Selecciona el punto que corresponde a Músculo digástrico."
+  },
+  {
+    "id": "suprahioideos-digastrico-rotulado",
+    "item": "digastrico",
+    "type": "escrita",
+    "plate": "suprahioideos",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "suprahioideos-milohioideo-mus-visual",
+    "item": "milohioideo-mus",
+    "type": "visual",
+    "plate": "suprahioideos",
+    "prompt": "Selecciona el punto que corresponde a Músculo milohioideo."
+  },
+  {
+    "id": "suprahioideos-milohioideo-mus-rotulado",
+    "item": "milohioideo-mus",
+    "type": "escrita",
+    "plate": "suprahioideos",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "suprahioideos-hioides-visual",
+    "item": "hioides",
+    "type": "visual",
+    "plate": "suprahioideos",
+    "prompt": "Selecciona el punto que corresponde a Hueso hioides."
+  },
+  {
+    "id": "suprahioideos-hioides-rotulado",
+    "item": "hioides",
+    "type": "escrita",
+    "plate": "suprahioideos",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "base-craneo-cribosa-visual",
+    "item": "cribosa",
+    "type": "visual",
+    "plate": "base-craneo",
+    "prompt": "Selecciona el punto que corresponde a Orificios de la lámina cribosa."
+  },
+  {
+    "id": "base-craneo-cribosa-rotulado",
+    "item": "cribosa",
+    "type": "escrita",
+    "plate": "base-craneo",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "base-craneo-redondo-visual",
+    "item": "redondo",
+    "type": "visual",
+    "plate": "base-craneo",
+    "prompt": "Selecciona el punto que corresponde a Foramen redondo."
+  },
+  {
+    "id": "base-craneo-redondo-rotulado",
+    "item": "redondo",
+    "type": "escrita",
+    "plate": "base-craneo",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "base-craneo-oval-visual",
+    "item": "oval",
+    "type": "visual",
+    "plate": "base-craneo",
+    "prompt": "Selecciona el punto que corresponde a Foramen oval."
+  },
+  {
+    "id": "base-craneo-oval-rotulado",
+    "item": "oval",
+    "type": "escrita",
+    "plate": "base-craneo",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "base-craneo-espinoso-visual",
+    "item": "espinoso",
+    "type": "visual",
+    "plate": "base-craneo",
+    "prompt": "Selecciona el punto que corresponde a Foramen espinoso."
+  },
+  {
+    "id": "base-craneo-espinoso-rotulado",
+    "item": "espinoso",
+    "type": "escrita",
+    "plate": "base-craneo",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "base-craneo-lacerum-visual",
+    "item": "lacerum",
+    "type": "visual",
+    "plate": "base-craneo",
+    "prompt": "Selecciona el punto que corresponde a Foramen lacerum."
+  },
+  {
+    "id": "base-craneo-lacerum-rotulado",
+    "item": "lacerum",
+    "type": "escrita",
+    "plate": "base-craneo",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "base-craneo-meato-visual",
+    "item": "meato",
+    "type": "visual",
+    "plate": "base-craneo",
+    "prompt": "Selecciona el punto que corresponde a Meato acústico interno."
+  },
+  {
+    "id": "base-craneo-meato-rotulado",
+    "item": "meato",
+    "type": "escrita",
+    "plate": "base-craneo",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "base-craneo-foramen-yugular-visual",
+    "item": "foramen-yugular",
+    "type": "visual",
+    "plate": "base-craneo",
+    "prompt": "Selecciona el punto que corresponde a Foramen yugular."
+  },
+  {
+    "id": "base-craneo-foramen-yugular-rotulado",
+    "item": "foramen-yugular",
+    "type": "escrita",
+    "plate": "base-craneo",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "base-craneo-magno-visual",
+    "item": "magno",
+    "type": "visual",
+    "plate": "base-craneo",
+    "prompt": "Selecciona el punto que corresponde a Foramen magno."
+  },
+  {
+    "id": "base-craneo-magno-rotulado",
+    "item": "magno",
+    "type": "escrita",
+    "plate": "base-craneo",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "huesos-craneo-visual",
+    "item": "craneo",
+    "type": "visual",
+    "plate": "huesos",
+    "prompt": "Selecciona el punto que corresponde a Huesos del cráneo."
+  },
+  {
+    "id": "huesos-craneo-rotulado",
+    "item": "craneo",
+    "type": "escrita",
+    "plate": "huesos",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "huesos-mandibula-visual",
+    "item": "mandibula",
+    "type": "visual",
+    "plate": "huesos",
+    "prompt": "Selecciona el punto que corresponde a Mandíbula."
+  },
+  {
+    "id": "huesos-mandibula-rotulado",
+    "item": "mandibula",
+    "type": "escrita",
+    "plate": "huesos",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "huesos-hioides-visual",
+    "item": "hioides",
+    "type": "visual",
+    "plate": "huesos",
+    "prompt": "Selecciona el punto que corresponde a Hueso hioides."
+  },
+  {
+    "id": "huesos-hioides-rotulado",
+    "item": "hioides",
+    "type": "escrita",
+    "plate": "huesos",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "huesos-cervicales-visual",
+    "item": "cervicales",
+    "type": "visual",
+    "plate": "huesos",
+    "prompt": "Selecciona el punto que corresponde a Vértebras cervicales."
+  },
+  {
+    "id": "huesos-cervicales-rotulado",
+    "item": "cervicales",
+    "type": "escrita",
+    "plate": "huesos",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "masticacion-temporal-mus-visual",
+    "item": "temporal-mus",
+    "type": "visual",
+    "plate": "masticacion",
+    "prompt": "Selecciona el punto que corresponde a Músculo temporal."
+  },
+  {
+    "id": "masticacion-temporal-mus-rotulado",
+    "item": "temporal-mus",
+    "type": "escrita",
+    "plate": "masticacion",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "masticacion-masetero-visual",
+    "item": "masetero",
+    "type": "visual",
+    "plate": "masticacion",
+    "prompt": "Selecciona el punto que corresponde a Músculo masetero."
+  },
+  {
+    "id": "masticacion-masetero-rotulado",
+    "item": "masetero",
+    "type": "escrita",
+    "plate": "masticacion",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "pterigoideos-pterigoideo-lat-visual",
+    "item": "pterigoideo-lat",
+    "type": "visual",
+    "plate": "pterigoideos",
+    "prompt": "Selecciona el punto que corresponde a Músculo pterigoideo lateral."
+  },
+  {
+    "id": "pterigoideos-pterigoideo-lat-rotulado",
+    "item": "pterigoideo-lat",
+    "type": "escrita",
+    "plate": "pterigoideos",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "pterigoideos-pterigoideo-med-visual",
+    "item": "pterigoideo-med",
+    "type": "visual",
+    "plate": "pterigoideos",
+    "prompt": "Selecciona el punto que corresponde a Músculo pterigoideo medial."
+  },
+  {
+    "id": "pterigoideos-pterigoideo-med-rotulado",
+    "item": "pterigoideo-med",
+    "type": "escrita",
+    "plate": "pterigoideos",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "trigemino-3d-trigemino-visual",
+    "item": "trigemino",
+    "type": "visual",
+    "plate": "trigemino-3d",
+    "prompt": "Selecciona el punto que corresponde a Nervio trigémino (V)."
+  },
+  {
+    "id": "trigemino-3d-trigemino-rotulado",
+    "item": "trigemino",
+    "type": "escrita",
+    "plate": "trigemino-3d",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "trigemino-3d-oftalmico-visual",
+    "item": "oftalmico",
+    "type": "visual",
+    "plate": "trigemino-3d",
+    "prompt": "Selecciona el punto que corresponde a Nervio oftálmico (V1)."
+  },
+  {
+    "id": "trigemino-3d-oftalmico-rotulado",
+    "item": "oftalmico",
+    "type": "escrita",
+    "plate": "trigemino-3d",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "trigemino-3d-maxilar-ner-visual",
+    "item": "maxilar-ner",
+    "type": "visual",
+    "plate": "trigemino-3d",
+    "prompt": "Selecciona el punto que corresponde a Nervio maxilar (V2)."
+  },
+  {
+    "id": "trigemino-3d-maxilar-ner-rotulado",
+    "item": "maxilar-ner",
+    "type": "escrita",
+    "plate": "trigemino-3d",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "trigemino-3d-mandibular-ner-visual",
+    "item": "mandibular-ner",
+    "type": "visual",
+    "plate": "trigemino-3d",
+    "prompt": "Selecciona el punto que corresponde a Nervio mandibular (V3)."
+  },
+  {
+    "id": "trigemino-3d-mandibular-ner-rotulado",
+    "item": "mandibular-ner",
+    "type": "escrita",
+    "plate": "trigemino-3d",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "trigemino-3d-lingual-visual",
+    "item": "lingual",
+    "type": "visual",
+    "plate": "trigemino-3d",
+    "prompt": "Selecciona el punto que corresponde a Nervio lingual."
+  },
+  {
+    "id": "trigemino-3d-lingual-rotulado",
+    "item": "lingual",
+    "type": "escrita",
+    "plate": "trigemino-3d",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "trigemino-3d-alveolar-inf-ner-visual",
+    "item": "alveolar-inf-ner",
+    "type": "visual",
+    "plate": "trigemino-3d",
+    "prompt": "Selecciona el punto que corresponde a Nervio alveolar inferior."
+  },
+  {
+    "id": "trigemino-3d-alveolar-inf-ner-rotulado",
+    "item": "alveolar-inf-ner",
+    "type": "escrita",
+    "plate": "trigemino-3d",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "trigemino-3d-milohioideo-ner-visual",
+    "item": "milohioideo-ner",
+    "type": "visual",
+    "plate": "trigemino-3d",
+    "prompt": "Selecciona el punto que corresponde a Nervio milohioideo."
+  },
+  {
+    "id": "trigemino-3d-milohioideo-ner-rotulado",
+    "item": "milohioideo-ner",
+    "type": "escrita",
+    "plate": "trigemino-3d",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "arterias-carotida-comun-visual",
+    "item": "carotida-comun",
+    "type": "visual",
+    "plate": "arterias",
+    "prompt": "Selecciona el punto que corresponde a Arteria carótida común."
+  },
+  {
+    "id": "arterias-carotida-comun-rotulado",
+    "item": "carotida-comun",
+    "type": "escrita",
+    "plate": "arterias",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "arterias-carotida-externa-visual",
+    "item": "carotida-externa",
+    "type": "visual",
+    "plate": "arterias",
+    "prompt": "Selecciona el punto que corresponde a Arteria carótida externa."
+  },
+  {
+    "id": "arterias-carotida-externa-rotulado",
+    "item": "carotida-externa",
+    "type": "escrita",
+    "plate": "arterias",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "arterias-carotida-interna-visual",
+    "item": "carotida-interna",
+    "type": "visual",
+    "plate": "arterias",
+    "prompt": "Selecciona el punto que corresponde a Arteria carótida interna."
+  },
+  {
+    "id": "arterias-carotida-interna-rotulado",
+    "item": "carotida-interna",
+    "type": "escrita",
+    "plate": "arterias",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "arterias-maxilar-art-visual",
+    "item": "maxilar-art",
+    "type": "visual",
+    "plate": "arterias",
+    "prompt": "Selecciona el punto que corresponde a Arteria maxilar."
+  },
+  {
+    "id": "arterias-maxilar-art-rotulado",
+    "item": "maxilar-art",
+    "type": "escrita",
+    "plate": "arterias",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "arterias-temporal-superficial-visual",
+    "item": "temporal-superficial",
+    "type": "visual",
+    "plate": "arterias",
+    "prompt": "Selecciona el punto que corresponde a Arteria temporal superficial."
+  },
+  {
+    "id": "arterias-temporal-superficial-rotulado",
+    "item": "temporal-superficial",
+    "type": "escrita",
+    "plate": "arterias",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "arterias-facial-art-visual",
+    "item": "facial-art",
+    "type": "visual",
+    "plate": "arterias",
+    "prompt": "Selecciona el punto que corresponde a Arteria facial."
+  },
+  {
+    "id": "arterias-facial-art-rotulado",
+    "item": "facial-art",
+    "type": "escrita",
+    "plate": "arterias",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "arterias-angular-visual",
+    "item": "angular",
+    "type": "visual",
+    "plate": "arterias",
+    "prompt": "Selecciona el punto que corresponde a Arteria angular."
+  },
+  {
+    "id": "arterias-angular-rotulado",
+    "item": "angular",
+    "type": "escrita",
+    "plate": "arterias",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "ramas-maxilar-meningea-media-visual",
+    "item": "meningea-media",
+    "type": "visual",
+    "plate": "ramas-maxilar",
+    "prompt": "Selecciona el punto que corresponde a Arteria meníngea media."
+  },
+  {
+    "id": "ramas-maxilar-meningea-media-rotulado",
+    "item": "meningea-media",
+    "type": "escrita",
+    "plate": "ramas-maxilar",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "ramas-maxilar-alveolar-inf-art-visual",
+    "item": "alveolar-inf-art",
+    "type": "visual",
+    "plate": "ramas-maxilar",
+    "prompt": "Selecciona el punto que corresponde a Arteria alveolar inferior."
+  },
+  {
+    "id": "ramas-maxilar-alveolar-inf-art-rotulado",
+    "item": "alveolar-inf-art",
+    "type": "escrita",
+    "plate": "ramas-maxilar",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "ramas-maxilar-milohioidea-art-visual",
+    "item": "milohioidea-art",
+    "type": "visual",
+    "plate": "ramas-maxilar",
+    "prompt": "Selecciona el punto que corresponde a Arteria milohioidea."
+  },
+  {
+    "id": "ramas-maxilar-milohioidea-art-rotulado",
+    "item": "milohioidea-art",
+    "type": "escrita",
+    "plate": "ramas-maxilar",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "ramas-maxilar-temporal-prof-ant-visual",
+    "item": "temporal-prof-ant",
+    "type": "visual",
+    "plate": "ramas-maxilar",
+    "prompt": "Selecciona el punto que corresponde a Arteria temporal profunda anterior."
+  },
+  {
+    "id": "ramas-maxilar-temporal-prof-ant-rotulado",
+    "item": "temporal-prof-ant",
+    "type": "escrita",
+    "plate": "ramas-maxilar",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "ramas-maxilar-temporal-prof-post-visual",
+    "item": "temporal-prof-post",
+    "type": "visual",
+    "plate": "ramas-maxilar",
+    "prompt": "Selecciona el punto que corresponde a Arteria temporal profunda posterior."
+  },
+  {
+    "id": "ramas-maxilar-temporal-prof-post-rotulado",
+    "item": "temporal-prof-post",
+    "type": "escrita",
+    "plate": "ramas-maxilar",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "venas-facial-vena-visual",
+    "item": "facial-vena",
+    "type": "visual",
+    "plate": "venas",
+    "prompt": "Selecciona el punto que corresponde a Vena facial."
+  },
+  {
+    "id": "venas-facial-vena-rotulado",
+    "item": "facial-vena",
+    "type": "escrita",
+    "plate": "venas",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "venas-retromandibular-visual",
+    "item": "retromandibular",
+    "type": "visual",
+    "plate": "venas",
+    "prompt": "Selecciona el punto que corresponde a Vena retromandibular."
+  },
+  {
+    "id": "venas-retromandibular-rotulado",
+    "item": "retromandibular",
+    "type": "escrita",
+    "plate": "venas",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  },
+  {
+    "id": "venas-yugular-interna-visual",
+    "item": "yugular-interna",
+    "type": "visual",
+    "plate": "venas",
+    "prompt": "Selecciona el punto que corresponde a Vena yugular interna."
+  },
+  {
+    "id": "venas-yugular-interna-rotulado",
+    "item": "yugular-interna",
+    "type": "escrita",
+    "plate": "venas",
+    "prompt": "Escribe el nombre de la estructura señalada con el punto 1."
+  }
+]

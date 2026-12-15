@@ -1,0 +1,584 @@
+[
+  {
+    "id": "cara-inferior",
+    "name": "Mímica · labios y comisura",
+    "category": "fac",
+    "asset": "cara-inferior.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "cigomatico-mayor",
+        "x": 60.63,
+        "y": 42.62
+      },
+      {
+        "id": "cigomatico-menor",
+        "x": 49.75,
+        "y": 26.78
+      },
+      {
+        "id": "risorio",
+        "x": 69.09,
+        "y": 59.11
+      },
+      {
+        "id": "orbicular-boca",
+        "x": 37.52,
+        "y": 54.37
+      },
+      {
+        "id": "depresor-angulo",
+        "x": 51.57,
+        "y": 78.38
+      },
+      {
+        "id": "depresor-labio",
+        "x": 44.22,
+        "y": 73.54
+      },
+      {
+        "id": "mentoniano",
+        "x": 33.87,
+        "y": 83.77
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  },
+  {
+    "id": "cara-profunda",
+    "name": "Mímica · plano profundo",
+    "category": "fac",
+    "asset": "cara-profunda.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "elevador-angulo",
+        "x": 36.78,
+        "y": 35.41
+      },
+      {
+        "id": "elevador-labio",
+        "x": 38.39,
+        "y": 20.8
+      },
+      {
+        "id": "cigomatico-mayor",
+        "x": 54.11,
+        "y": 42.65
+      },
+      {
+        "id": "depresor-angulo",
+        "x": 44.89,
+        "y": 78.46
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  },
+  {
+    "id": "cara-superior",
+    "name": "Mímica · ojos y nariz",
+    "category": "fac",
+    "asset": "cara-superior.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "orbicular-ojo",
+        "x": 60.72,
+        "y": 38.49
+      },
+      {
+        "id": "orbicular-palpebral",
+        "x": 53.62,
+        "y": 43.63
+      },
+      {
+        "id": "procer",
+        "x": 32.9,
+        "y": 25.73
+      },
+      {
+        "id": "nasal",
+        "x": 33.23,
+        "y": 57.2
+      },
+      {
+        "id": "elevador-labio-ala",
+        "x": 39.98,
+        "y": 64.66
+      },
+      {
+        "id": "elevador-labio",
+        "x": 47.12,
+        "y": 69.95
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  },
+  {
+    "id": "cuello",
+    "name": "Cuello · plano superficial",
+    "category": "fac",
+    "asset": "cuello.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "ecm",
+        "x": 47.93,
+        "y": 43.3
+      },
+      {
+        "id": "platisma",
+        "x": 42.03,
+        "y": 57.83
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  },
+  {
+    "id": "suprahioideos",
+    "name": "Cuello · plano suprahioideo",
+    "category": "fac",
+    "asset": "suprahioideos.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "digastrico",
+        "x": 43.73,
+        "y": 54.53
+      },
+      {
+        "id": "milohioideo-mus",
+        "x": 28.37,
+        "y": 51.63
+      },
+      {
+        "id": "hioides",
+        "x": 33.63,
+        "y": 69.5
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  },
+  {
+    "id": "mejilla",
+    "name": "Mejilla · buccinador",
+    "category": "fac",
+    "asset": "mejilla.webp",
+    "width": 310,
+    "quiz": false,
+    "note": "Gray, fig. 380. Músculos de la mejilla en un corte lateral.",
+    "points": [
+      {
+        "id": "buccinador",
+        "x": 60.07,
+        "y": 41.2
+      },
+      {
+        "id": "orbicular-boca",
+        "x": 77.43,
+        "y": 46.8
+      },
+      {
+        "id": "ala-nariz",
+        "x": 94.79,
+        "y": 36.4
+      }
+    ]
+  },
+  {
+    "id": "base-craneo",
+    "name": "Base craneal · vista superior",
+    "category": "for",
+    "asset": "base-craneo.webp",
+    "width": 316,
+    "quiz": true,
+    "note": "Hemibase craneal derecha de Gray (1918). Anterior arriba; la línea media está a la izquierda.",
+    "points": [
+      {
+        "id": "cribosa",
+        "x": 10.0,
+        "y": 23.42
+      },
+      {
+        "id": "redondo",
+        "x": 28.18,
+        "y": 50.06
+      },
+      {
+        "id": "oval",
+        "x": 37.27,
+        "y": 58.3
+      },
+      {
+        "id": "espinoso",
+        "x": 45.91,
+        "y": 62.29
+      },
+      {
+        "id": "lacerum",
+        "x": 25.23,
+        "y": 62.68
+      },
+      {
+        "id": "meato",
+        "x": 37.27,
+        "y": 73.36
+      },
+      {
+        "id": "foramen-yugular",
+        "x": 37.27,
+        "y": 80.44
+      },
+      {
+        "id": "magno",
+        "x": 10.91,
+        "y": 85.33
+      }
+    ]
+  },
+  {
+    "id": "huesos",
+    "name": "Cráneo y cuello",
+    "category": "hue",
+    "asset": "huesos.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "craneo",
+        "x": 46.6,
+        "y": 43.44
+      },
+      {
+        "id": "mandibula",
+        "x": 39.31,
+        "y": 66.44
+      },
+      {
+        "id": "hioides",
+        "x": 44.37,
+        "y": 71.77
+      },
+      {
+        "id": "cervicales",
+        "x": 51.82,
+        "y": 72.58
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  },
+  {
+    "id": "masticacion",
+    "name": "Masticación superficial",
+    "category": "mas",
+    "asset": "masticacion.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "temporal-mus",
+        "x": 44.47,
+        "y": 36.3
+      },
+      {
+        "id": "masetero",
+        "x": 39.33,
+        "y": 71.93
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  },
+  {
+    "id": "pterigoideos",
+    "name": "Masticación profunda",
+    "category": "mas",
+    "asset": "pterigoideos.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "pterigoideo-lat",
+        "x": 55.37,
+        "y": 28.01
+      },
+      {
+        "id": "pterigoideo-med",
+        "x": 49.56,
+        "y": 63.06
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  },
+  {
+    "id": "trigemino-3d",
+    "name": "Trigémino · divisiones y ramas",
+    "category": "ner",
+    "asset": "trigemino-3d.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "trigemino",
+        "x": 63.59,
+        "y": 32.83
+      },
+      {
+        "id": "oftalmico",
+        "x": 37.15,
+        "y": 22.37
+      },
+      {
+        "id": "maxilar-ner",
+        "x": 39.43,
+        "y": 47.33
+      },
+      {
+        "id": "mandibular-ner",
+        "x": 59.19,
+        "y": 49.53
+      },
+      {
+        "id": "lingual",
+        "x": 55.54,
+        "y": 71.42
+      },
+      {
+        "id": "alveolar-inf-ner",
+        "x": 40.1,
+        "y": 80.94
+      },
+      {
+        "id": "milohioideo-ner",
+        "x": 49.04,
+        "y": 80.47
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  },
+  {
+    "id": "orbita",
+    "name": "Órbita · ramas de V1",
+    "category": "ner",
+    "asset": "orbita.webp",
+    "width": 580,
+    "quiz": false,
+    "note": "Gray, fig. 777. V1 y sus ramas orbitarias en una vista de disección.",
+    "points": [
+      {
+        "id": "oftalmico",
+        "x": 38.71,
+        "y": 50.11
+      },
+      {
+        "id": "frontal-ner",
+        "x": 74.71,
+        "y": 30.33
+      },
+      {
+        "id": "lagrimal-ner",
+        "x": 82.57,
+        "y": 39.56
+      },
+      {
+        "id": "nasociliar",
+        "x": 55.86,
+        "y": 44.84
+      },
+      {
+        "id": "maxilar-ner",
+        "x": 35.57,
+        "y": 59.78
+      }
+    ]
+  },
+  {
+    "id": "v2-grabado",
+    "name": "Maxilar · ramas de V2",
+    "category": "ner",
+    "asset": "v2-grabado.webp",
+    "width": 580,
+    "quiz": false,
+    "note": "Gray, fig. 779. Vista profunda de V2 y los nervios petrosos.",
+    "points": [
+      {
+        "id": "maxilar-ner",
+        "x": 57.17,
+        "y": 43.22
+      },
+      {
+        "id": "infraorbitario",
+        "x": 36.67,
+        "y": 46.8
+      },
+      {
+        "id": "alveolar-post-sup-ner",
+        "x": 48.67,
+        "y": 53.45
+      },
+      {
+        "id": "petroso-mayor",
+        "x": 69.0,
+        "y": 42.46
+      },
+      {
+        "id": "petroso-profundo",
+        "x": 67.0,
+        "y": 53.96
+      }
+    ]
+  },
+  {
+    "id": "v3-grabado",
+    "name": "Mandíbula · nervios profundos",
+    "category": "ner",
+    "asset": "v3-grabado.webp",
+    "width": 580,
+    "quiz": false,
+    "note": "Gray, fig. 782. Disección medial de ramas mandibulares y región del ganglio ótico.",
+    "points": [
+      {
+        "id": "mandibular-ner",
+        "x": 54.67,
+        "y": 34.24
+      },
+      {
+        "id": "lingual",
+        "x": 40.17,
+        "y": 68.07
+      },
+      {
+        "id": "alveolar-inf-ner",
+        "x": 53.67,
+        "y": 64.29
+      },
+      {
+        "id": "milohioideo-ner",
+        "x": 45.17,
+        "y": 74.58
+      },
+      {
+        "id": "auriculotemporal",
+        "x": 67.83,
+        "y": 45.38
+      },
+      {
+        "id": "petroso-menor",
+        "x": 58.0,
+        "y": 26.47
+      }
+    ]
+  },
+  {
+    "id": "arterias",
+    "name": "Arterias laterales",
+    "category": "vasos",
+    "asset": "arterias.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "carotida-comun",
+        "x": 51.91,
+        "y": 79.35
+      },
+      {
+        "id": "carotida-externa",
+        "x": 53.04,
+        "y": 54.26
+      },
+      {
+        "id": "carotida-interna",
+        "x": 53.03,
+        "y": 43.2
+      },
+      {
+        "id": "maxilar-art",
+        "x": 43.48,
+        "y": 44.68
+      },
+      {
+        "id": "temporal-superficial",
+        "x": 57.32,
+        "y": 25.6
+      },
+      {
+        "id": "facial-art",
+        "x": 42.6,
+        "y": 54.65
+      },
+      {
+        "id": "angular",
+        "x": 34.15,
+        "y": 30.75
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  },
+  {
+    "id": "ramas-maxilar",
+    "name": "Ramas de la arteria maxilar",
+    "category": "vasos",
+    "asset": "ramas-maxilar.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "meningea-media",
+        "x": 69.17,
+        "y": 40.66
+      },
+      {
+        "id": "alveolar-inf-art",
+        "x": 50.72,
+        "y": 78.17
+      },
+      {
+        "id": "milohioidea-art",
+        "x": 63.31,
+        "y": 70.17
+      },
+      {
+        "id": "temporal-prof-ant",
+        "x": 55.93,
+        "y": 25.34
+      },
+      {
+        "id": "temporal-prof-post",
+        "x": 61.73,
+        "y": 20.65
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  },
+  {
+    "id": "venas",
+    "name": "Retorno venoso facial",
+    "category": "vasos",
+    "asset": "venas.webp",
+    "width": 580,
+    "points": [
+      {
+        "id": "facial-vena",
+        "x": 39.44,
+        "y": 35.21
+      },
+      {
+        "id": "retromandibular",
+        "x": 57.86,
+        "y": 24.44
+      },
+      {
+        "id": "yugular-interna",
+        "x": 58.16,
+        "y": 39.93
+      }
+    ],
+    "quiz": true,
+    "note": "Vista fija derivada de Z-Anatomy. Los puntos señalan estructuras visibles desde este ángulo."
+  }
+]

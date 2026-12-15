@@ -1,0 +1,961 @@
+{
+  "carotida-comun": [
+    {
+      "objeto": "Left common carotid artery",
+      "caras_originales": 320,
+      "caras_exportadas": 320
+    },
+    {
+      "objeto": "Right common carotid artery",
+      "caras_originales": 240,
+      "caras_exportadas": 240
+    }
+  ],
+  "carotida-externa": [
+    {
+      "objeto": "External carotid artery.l",
+      "caras_originales": 480,
+      "caras_exportadas": 480
+    },
+    {
+      "objeto": "External carotid artery.r",
+      "caras_originales": 480,
+      "caras_exportadas": 480
+    }
+  ],
+  "carotida-interna": [
+    {
+      "objeto": "Internal carotid artery.l",
+      "caras_originales": 800,
+      "caras_exportadas": 800
+    },
+    {
+      "objeto": "Internal carotid artery.r",
+      "caras_originales": 800,
+      "caras_exportadas": 800
+    }
+  ],
+  "maxilar-art": [
+    {
+      "objeto": "Maxillary artery.l",
+      "caras_originales": 2640,
+      "caras_exportadas": 4800
+    },
+    {
+      "objeto": "Maxillary artery.r",
+      "caras_originales": 2640,
+      "caras_exportadas": 4800
+    }
+  ],
+  "temporal-superficial": [
+    {
+      "objeto": "Superficial temporal artery.l",
+      "caras_originales": 7280,
+      "caras_exportadas": 4799
+    },
+    {
+      "objeto": "Superficial temporal artery.r",
+      "caras_originales": 7280,
+      "caras_exportadas": 4799
+    }
+  ],
+  "meningea-media": [
+    {
+      "objeto": "Middle meningeal artery.l",
+      "caras_originales": 400,
+      "caras_exportadas": 400
+    },
+    {
+      "objeto": "Middle meningeal artery.r",
+      "caras_originales": 400,
+      "caras_exportadas": 400
+    }
+  ],
+  "alveolar-inf-art": [
+    {
+      "objeto": "Inferior alveolar artery.l",
+      "caras_originales": 1440,
+      "caras_exportadas": 1440
+    },
+    {
+      "objeto": "Inferior alveolar artery.r",
+      "caras_originales": 1440,
+      "caras_exportadas": 1440
+    }
+  ],
+  "milohioidea-art": [
+    {
+      "objeto": "Mylohyoid branch of inferior alveolar artery.l",
+      "caras_originales": 880,
+      "caras_exportadas": 880
+    },
+    {
+      "objeto": "Mylohyoid branch of inferior alveolar artery.r",
+      "caras_originales": 880,
+      "caras_exportadas": 880
+    }
+  ],
+  "temporal-prof-ant": [
+    {
+      "objeto": "Anterior deep temporal artery.l",
+      "caras_originales": 1120,
+      "caras_exportadas": 1120
+    },
+    {
+      "objeto": "Anterior deep temporal artery.r",
+      "caras_originales": 1120,
+      "caras_exportadas": 1120
+    }
+  ],
+  "temporal-prof-post": [
+    {
+      "objeto": "Posterior deep temporal artery.l",
+      "caras_originales": 1040,
+      "caras_exportadas": 1040
+    },
+    {
+      "objeto": "Posterior deep temporal artery.r",
+      "caras_originales": 1040,
+      "caras_exportadas": 1040
+    }
+  ],
+  "facial-art": [
+    {
+      "objeto": "Facial artery.l",
+      "caras_originales": 720,
+      "caras_exportadas": 720
+    },
+    {
+      "objeto": "Facial artery.r",
+      "caras_originales": 720,
+      "caras_exportadas": 720
+    }
+  ],
+  "angular": [
+    {
+      "objeto": "Angular artery.l",
+      "caras_originales": 3280,
+      "caras_exportadas": 4800
+    },
+    {
+      "objeto": "Angular artery.r",
+      "caras_originales": 3280,
+      "caras_exportadas": 4800
+    }
+  ],
+  "etmoidal-ant": [
+    {
+      "objeto": "Anterior ethmoidal artery.l",
+      "caras_originales": 1040,
+      "caras_exportadas": 1040
+    },
+    {
+      "objeto": "Anterior ethmoidal artery.r",
+      "caras_originales": 1040,
+      "caras_exportadas": 1040
+    }
+  ],
+  "oftalmica-art": [
+    {
+      "objeto": "Ophthalmic artery.l",
+      "caras_originales": 480,
+      "caras_exportadas": 480
+    },
+    {
+      "objeto": "Ophthalmic artery.r",
+      "caras_originales": 480,
+      "caras_exportadas": 480
+    }
+  ],
+  "vert-art": [
+    {
+      "objeto": "Vertebral artery.l",
+      "caras_originales": 1360,
+      "caras_exportadas": 1360
+    },
+    {
+      "objeto": "Vertebral artery.r",
+      "caras_originales": 1360,
+      "caras_exportadas": 1360
+    }
+  ],
+  "espinal-ant": [
+    {
+      "objeto": "Anterior spinal artery.l",
+      "caras_originales": 480,
+      "caras_exportadas": 480
+    },
+    {
+      "objeto": "Anterior spinal artery.r",
+      "caras_originales": 480,
+      "caras_exportadas": 480
+    }
+  ],
+  "facial-vena": [
+    {
+      "objeto": "Facial vein.l",
+      "caras_originales": 960,
+      "caras_exportadas": 960
+    },
+    {
+      "objeto": "Facial vein.r",
+      "caras_originales": 960,
+      "caras_exportadas": 960
+    }
+  ],
+  "retromandibular": [
+    {
+      "objeto": "Retromandibular vein.l",
+      "caras_originales": 160,
+      "caras_exportadas": 160
+    },
+    {
+      "objeto": "Retromandibular vein.r",
+      "caras_originales": 160,
+      "caras_exportadas": 160
+    },
+    {
+      "objeto": "Anterior division of retromandibular vein.l",
+      "caras_originales": 160,
+      "caras_exportadas": 160
+    },
+    {
+      "objeto": "Anterior division of retromandibular vein.r",
+      "caras_originales": 160,
+      "caras_exportadas": 160
+    },
+    {
+      "objeto": "Posterior division of retromandibular vein.l",
+      "caras_originales": 160,
+      "caras_exportadas": 160
+    },
+    {
+      "objeto": "Posterior division of retromandibular vein.r",
+      "caras_originales": 160,
+      "caras_exportadas": 160
+    }
+  ],
+  "yugular-interna": [
+    {
+      "objeto": "Internal jugular vein.l",
+      "caras_originales": 960,
+      "caras_exportadas": 960
+    },
+    {
+      "objeto": "Internal jugular vein.r",
+      "caras_originales": 960,
+      "caras_exportadas": 960
+    }
+  ],
+  "oftalmicas-ven": [
+    {
+      "objeto": "Superior ophthalmic vein.l",
+      "caras_originales": 320,
+      "caras_exportadas": 320
+    },
+    {
+      "objeto": "Superior ophthalmic vein.r",
+      "caras_originales": 320,
+      "caras_exportadas": 320
+    },
+    {
+      "objeto": "Inferior ophthalmic vein.l",
+      "caras_originales": 240,
+      "caras_exportadas": 240
+    },
+    {
+      "objeto": "Inferior ophthalmic vein.r",
+      "caras_originales": 240,
+      "caras_exportadas": 240
+    }
+  ],
+  "seno-petroso-inf": [
+    {
+      "objeto": "Inferior petrosal sinus.l",
+      "caras_originales": 480,
+      "caras_exportadas": 480
+    },
+    {
+      "objeto": "Inferior petrosal sinus.r",
+      "caras_originales": 480,
+      "caras_exportadas": 480
+    }
+  ],
+  "seno-sigmoideo": [
+    {
+      "objeto": "Sigmoid sinus.l",
+      "caras_originales": 240,
+      "caras_exportadas": 240
+    },
+    {
+      "objeto": "Sigmoid sinus.r",
+      "caras_originales": 240,
+      "caras_exportadas": 240
+    }
+  ],
+  "temporal-mus": [
+    {
+      "objeto": "Temporalis muscle.l",
+      "caras_originales": 10260,
+      "caras_exportadas": 2400
+    },
+    {
+      "objeto": "Temporalis muscle.r",
+      "caras_originales": 10260,
+      "caras_exportadas": 2400
+    }
+  ],
+  "masetero": [
+    {
+      "objeto": "Superficial part of masseter.l",
+      "caras_originales": 1402,
+      "caras_exportadas": 1402
+    },
+    {
+      "objeto": "Superficial part of masseter.r",
+      "caras_originales": 1402,
+      "caras_exportadas": 1402
+    },
+    {
+      "objeto": "Deep part of masseter.l",
+      "caras_originales": 994,
+      "caras_exportadas": 994
+    },
+    {
+      "objeto": "Deep part of masseter.r",
+      "caras_originales": 994,
+      "caras_exportadas": 994
+    }
+  ],
+  "pterigoideo-lat": [
+    {
+      "objeto": "Superior head of lateral pterygoid muscle.l",
+      "caras_originales": 226,
+      "caras_exportadas": 226
+    },
+    {
+      "objeto": "Superior head of lateral pterygoid muscle.r",
+      "caras_originales": 226,
+      "caras_exportadas": 226
+    },
+    {
+      "objeto": "Inferior head of lateral pterygoid muscle.l",
+      "caras_originales": 326,
+      "caras_exportadas": 326
+    },
+    {
+      "objeto": "Inferior head of lateral pterygoid muscle.r",
+      "caras_originales": 326,
+      "caras_exportadas": 326
+    }
+  ],
+  "pterigoideo-med": [
+    {
+      "objeto": "Medial pterygoid muscle.l",
+      "caras_originales": 496,
+      "caras_exportadas": 496
+    },
+    {
+      "objeto": "Medial pterygoid muscle.r",
+      "caras_originales": 496,
+      "caras_exportadas": 496
+    }
+  ],
+  "orbicular-ojo": [
+    {
+      "objeto": "Orbital part of orbicularis oculi.l",
+      "caras_originales": 2390,
+      "caras_exportadas": 2390
+    },
+    {
+      "objeto": "Orbital part of orbicularis oculi.r",
+      "caras_originales": 2390,
+      "caras_exportadas": 2390
+    }
+  ],
+  "orbicular-palpebral": [
+    {
+      "objeto": "Palpebral part of orbicularis oculi.l",
+      "caras_originales": 830,
+      "caras_exportadas": 830
+    },
+    {
+      "objeto": "Palpebral part of orbicularis oculi.r",
+      "caras_originales": 830,
+      "caras_exportadas": 830
+    }
+  ],
+  "procer": [
+    {
+      "objeto": "Procerus muscle.l",
+      "caras_originales": 546,
+      "caras_exportadas": 546
+    },
+    {
+      "objeto": "Procerus muscle.r",
+      "caras_originales": 546,
+      "caras_exportadas": 546
+    }
+  ],
+  "nasal": [
+    {
+      "objeto": "Nasalis muscle.l",
+      "caras_originales": 704,
+      "caras_exportadas": 704
+    },
+    {
+      "objeto": "Nasalis muscle.r",
+      "caras_originales": 704,
+      "caras_exportadas": 704
+    }
+  ],
+  "elevador-angulo": [
+    {
+      "objeto": "Levator anguli oris.l",
+      "caras_originales": 330,
+      "caras_exportadas": 330
+    },
+    {
+      "objeto": "Levator anguli oris.r",
+      "caras_originales": 330,
+      "caras_exportadas": 330
+    }
+  ],
+  "elevador-labio-ala": [
+    {
+      "objeto": "Levator nasolabialis.l",
+      "caras_originales": 172,
+      "caras_exportadas": 172
+    },
+    {
+      "objeto": "Levator nasolabialis.r",
+      "caras_originales": 172,
+      "caras_exportadas": 172
+    }
+  ],
+  "elevador-labio": [
+    {
+      "objeto": "Levator labii superioris.l",
+      "caras_originales": 540,
+      "caras_exportadas": 540
+    },
+    {
+      "objeto": "Levator labii superioris.r",
+      "caras_originales": 540,
+      "caras_exportadas": 540
+    }
+  ],
+  "cigomatico-mayor": [
+    {
+      "objeto": "Zygomaticus major muscle.l",
+      "caras_originales": 798,
+      "caras_exportadas": 798
+    },
+    {
+      "objeto": "Zygomaticus major muscle.r",
+      "caras_originales": 798,
+      "caras_exportadas": 798
+    }
+  ],
+  "cigomatico-menor": [
+    {
+      "objeto": "Zygomaticus minor muscle.l",
+      "caras_originales": 432,
+      "caras_exportadas": 432
+    },
+    {
+      "objeto": "Zygomaticus minor muscle.r",
+      "caras_originales": 432,
+      "caras_exportadas": 432
+    }
+  ],
+  "orbicular-boca": [
+    {
+      "objeto": "Orbicularis oris muscle.l",
+      "caras_originales": 1880,
+      "caras_exportadas": 1880
+    },
+    {
+      "objeto": "Orbicularis oris muscle.r",
+      "caras_originales": 1880,
+      "caras_exportadas": 1880
+    }
+  ],
+  "risorio": [
+    {
+      "objeto": "Risorius muscle.l",
+      "caras_originales": 592,
+      "caras_exportadas": 592
+    },
+    {
+      "objeto": "Risorius muscle.r",
+      "caras_originales": 592,
+      "caras_exportadas": 592
+    }
+  ],
+  "depresor-angulo": [
+    {
+      "objeto": "Depressor anguli oris.l",
+      "caras_originales": 594,
+      "caras_exportadas": 594
+    },
+    {
+      "objeto": "Depressor anguli oris.r",
+      "caras_originales": 594,
+      "caras_exportadas": 594
+    }
+  ],
+  "depresor-labio": [
+    {
+      "objeto": "Depressor labii inferioris.l",
+      "caras_originales": 832,
+      "caras_exportadas": 832
+    },
+    {
+      "objeto": "Depressor labii inferioris.r",
+      "caras_originales": 832,
+      "caras_exportadas": 832
+    }
+  ],
+  "mentoniano": [
+    {
+      "objeto": "Mentalis muscle.l",
+      "caras_originales": 166,
+      "caras_exportadas": 166
+    },
+    {
+      "objeto": "Mentalis muscle.r",
+      "caras_originales": 166,
+      "caras_exportadas": 166
+    }
+  ],
+  "platisma": [
+    {
+      "objeto": "Platysma.l",
+      "caras_originales": 6548,
+      "caras_exportadas": 2400
+    },
+    {
+      "objeto": "Platysma.r",
+      "caras_originales": 6548,
+      "caras_exportadas": 2400
+    }
+  ],
+  "digastrico": [
+    {
+      "objeto": "Anterior belly of digastric muscle.l",
+      "caras_originales": 392,
+      "caras_exportadas": 392
+    },
+    {
+      "objeto": "Anterior belly of digastric muscle.r",
+      "caras_originales": 392,
+      "caras_exportadas": 392
+    },
+    {
+      "objeto": "Posterior belly of digastric muscle.l",
+      "caras_originales": 1276,
+      "caras_exportadas": 1276
+    },
+    {
+      "objeto": "Posterior belly of digastric muscle.r",
+      "caras_originales": 1276,
+      "caras_exportadas": 1276
+    },
+    {
+      "objeto": "Intermediate tendon of digastric muscle.l",
+      "caras_originales": 228,
+      "caras_exportadas": 228
+    },
+    {
+      "objeto": "Intermediate tendon of digastric muscle.r",
+      "caras_originales": 228,
+      "caras_exportadas": 228
+    }
+  ],
+  "milohioideo-mus": [
+    {
+      "objeto": "Mylohyoid muscle.l",
+      "caras_originales": 1122,
+      "caras_exportadas": 1122
+    },
+    {
+      "objeto": "Mylohyoid muscle.r",
+      "caras_originales": 1122,
+      "caras_exportadas": 1122
+    }
+  ],
+  "ecm": [
+    {
+      "objeto": "Sternocleidomastoid muscle.l",
+      "caras_originales": 4952,
+      "caras_exportadas": 2400
+    },
+    {
+      "objeto": "Sternocleidomastoid muscle.r",
+      "caras_originales": 4952,
+      "caras_exportadas": 2400
+    }
+  ],
+  "trigemino": [
+    {
+      "objeto": "Trigeminal nerve (V).l",
+      "caras_originales": 672,
+      "caras_exportadas": 672
+    },
+    {
+      "objeto": "Trigeminal nerve (V).r",
+      "caras_originales": 672,
+      "caras_exportadas": 672
+    }
+  ],
+  "oftalmico": [
+    {
+      "objeto": "Ophthalmic nerve.l",
+      "caras_originales": 1920,
+      "caras_exportadas": 1920
+    },
+    {
+      "objeto": "Ophthalmic nerve.r",
+      "caras_originales": 1920,
+      "caras_exportadas": 1920
+    }
+  ],
+  "maxilar-ner": [
+    {
+      "objeto": "Maxillary nerve.l",
+      "caras_originales": 2240,
+      "caras_exportadas": 2240
+    },
+    {
+      "objeto": "Maxillary nerve.r",
+      "caras_originales": 2240,
+      "caras_exportadas": 2240
+    }
+  ],
+  "mandibular-ner": [
+    {
+      "objeto": "Anterior division of mandibular nerve.l",
+      "caras_originales": 176,
+      "caras_exportadas": 176
+    },
+    {
+      "objeto": "Anterior division of mandibular nerve.r",
+      "caras_originales": 176,
+      "caras_exportadas": 176
+    },
+    {
+      "objeto": "Posterior division of mandibular nerve.l",
+      "caras_originales": 256,
+      "caras_exportadas": 256
+    },
+    {
+      "objeto": "Posterior division of mandibular nerve.r",
+      "caras_originales": 256,
+      "caras_exportadas": 256
+    }
+  ],
+  "lingual": [
+    {
+      "objeto": "Lingual nerve.l",
+      "caras_originales": 736,
+      "caras_exportadas": 736
+    },
+    {
+      "objeto": "Lingual nerve.r",
+      "caras_originales": 736,
+      "caras_exportadas": 736
+    }
+  ],
+  "alveolar-inf-ner": [
+    {
+      "objeto": "Inferior alveolar nerve.l",
+      "caras_originales": 4832,
+      "caras_exportadas": 4703
+    },
+    {
+      "objeto": "Inferior alveolar nerve.r",
+      "caras_originales": 4832,
+      "caras_exportadas": 4703
+    }
+  ],
+  "milohioideo-ner": [
+    {
+      "objeto": "Nerve to mylohyoid muscle.l",
+      "caras_originales": 992,
+      "caras_exportadas": 992
+    },
+    {
+      "objeto": "Nerve to mylohyoid muscle.r",
+      "caras_originales": 992,
+      "caras_exportadas": 992
+    }
+  ],
+  "olfatorio": [
+    {
+      "objeto": "Olfactory nerve (I).l",
+      "caras_originales": 7728,
+      "caras_exportadas": 4685
+    },
+    {
+      "objeto": "Olfactory nerve (I).r",
+      "caras_originales": 7728,
+      "caras_exportadas": 4685
+    }
+  ],
+  "optico": [
+    {
+      "objeto": "Optic nerve (II).l",
+      "caras_originales": 496,
+      "caras_exportadas": 496
+    },
+    {
+      "objeto": "Optic nerve (II).r",
+      "caras_originales": 496,
+      "caras_exportadas": 496
+    }
+  ],
+  "oculomotor": [
+    {
+      "objeto": "Oculomotor nerve (III).l",
+      "caras_originales": 2512,
+      "caras_exportadas": 4692
+    },
+    {
+      "objeto": "Oculomotor nerve (III).r",
+      "caras_originales": 2512,
+      "caras_exportadas": 4692
+    }
+  ],
+  "troclear": [
+    {
+      "objeto": "Trochlear nerve (IV).l",
+      "caras_originales": 1056,
+      "caras_exportadas": 1056
+    },
+    {
+      "objeto": "Trochlear nerve (IV).r",
+      "caras_originales": 1056,
+      "caras_exportadas": 1056
+    }
+  ],
+  "abducens": [
+    {
+      "objeto": "Abducens nerve (VI).l",
+      "caras_originales": 1392,
+      "caras_exportadas": 1392
+    },
+    {
+      "objeto": "Abducens nerve (VI).r",
+      "caras_originales": 1392,
+      "caras_exportadas": 1392
+    }
+  ],
+  "facial-ner": [
+    {
+      "objeto": "Facial nerve (VII).l",
+      "caras_originales": 7712,
+      "caras_exportadas": 4740
+    },
+    {
+      "objeto": "Facial nerve (VII).r",
+      "caras_originales": 7712,
+      "caras_exportadas": 4740
+    }
+  ],
+  "vestibulococlear": [
+    {
+      "objeto": "Vestibulocochlear nerve (VIII).l",
+      "caras_originales": 512,
+      "caras_exportadas": 512
+    },
+    {
+      "objeto": "Vestibulocochlear nerve (VIII).r",
+      "caras_originales": 512,
+      "caras_exportadas": 512
+    }
+  ],
+  "glosofaringeo": [
+    {
+      "objeto": "Glossopharyngeal nerve (IX).l",
+      "caras_originales": 3792,
+      "caras_exportadas": 4728
+    },
+    {
+      "objeto": "Glossopharyngeal nerve (IX).r",
+      "caras_originales": 3792,
+      "caras_exportadas": 4728
+    }
+  ],
+  "vago": [
+    {
+      "objeto": "Vagus nerve (X).l",
+      "caras_originales": 4112,
+      "caras_exportadas": 4734
+    },
+    {
+      "objeto": "Vagus nerve (X).r",
+      "caras_originales": 12976,
+      "caras_exportadas": 4736
+    }
+  ],
+  "accesorio": [
+    {
+      "objeto": "Accessory nerve (XI).l",
+      "caras_originales": 4336,
+      "caras_exportadas": 4745
+    },
+    {
+      "objeto": "Accessory nerve (XI).r",
+      "caras_originales": 4336,
+      "caras_exportadas": 4745
+    }
+  ],
+  "hipogloso": [
+    {
+      "objeto": "Hypoglossal nerve (XII).l",
+      "caras_originales": 4608,
+      "caras_exportadas": 4732
+    },
+    {
+      "objeto": "Hypoglossal nerve (XII).r",
+      "caras_originales": 4608,
+      "caras_exportadas": 4732
+    }
+  ],
+  "bulbo": [
+    {
+      "objeto": "Medulla oblongata.l",
+      "caras_originales": 6078,
+      "caras_exportadas": 2400
+    },
+    {
+      "objeto": "Medulla oblongata.r",
+      "caras_originales": 6078,
+      "caras_exportadas": 2400
+    }
+  ],
+  "mandibula": [
+    {
+      "objeto": "Mandible",
+      "caras_originales": 18838,
+      "caras_exportadas": 6200
+    }
+  ],
+  "craneo": [
+    {
+      "objeto": "Frontal bone",
+      "caras_originales": 7754,
+      "caras_exportadas": 6216
+    },
+    {
+      "objeto": "Parietal bone.l",
+      "caras_originales": 6886,
+      "caras_exportadas": 6200
+    },
+    {
+      "objeto": "Parietal bone.r",
+      "caras_originales": 6713,
+      "caras_exportadas": 6260
+    },
+    {
+      "objeto": "Temporal bone.l",
+      "caras_originales": 14094,
+      "caras_exportadas": 6200
+    },
+    {
+      "objeto": "Temporal bone.r",
+      "caras_originales": 14094,
+      "caras_exportadas": 6200
+    },
+    {
+      "objeto": "Occipital bone",
+      "caras_originales": 7493,
+      "caras_exportadas": 6231
+    },
+    {
+      "objeto": "Sphenoid bone",
+      "caras_originales": 7308,
+      "caras_exportadas": 6200
+    },
+    {
+      "objeto": "Ethmoid bone",
+      "caras_originales": 3775,
+      "caras_exportadas": 3775
+    },
+    {
+      "objeto": "Maxilla.l",
+      "caras_originales": 4798,
+      "caras_exportadas": 4798
+    },
+    {
+      "objeto": "Maxilla.r",
+      "caras_originales": 4798,
+      "caras_exportadas": 4798
+    },
+    {
+      "objeto": "Nasal bone.l",
+      "caras_originales": 292,
+      "caras_exportadas": 292
+    },
+    {
+      "objeto": "Nasal bone.r",
+      "caras_originales": 292,
+      "caras_exportadas": 292
+    },
+    {
+      "objeto": "Zygomatic bone.l",
+      "caras_originales": 1328,
+      "caras_exportadas": 1328
+    },
+    {
+      "objeto": "Zygomatic bone.r",
+      "caras_originales": 1328,
+      "caras_exportadas": 1328
+    }
+  ],
+  "hioides": [
+    {
+      "objeto": "Hyoid bone",
+      "caras_originales": 1310,
+      "caras_exportadas": 1310
+    }
+  ],
+  "cervicales": [
+    {
+      "objeto": "Atlas (C1)",
+      "caras_originales": 2146,
+      "caras_exportadas": 2146
+    },
+    {
+      "objeto": "Axis (C2)",
+      "caras_originales": 2244,
+      "caras_exportadas": 2244
+    },
+    {
+      "objeto": "Vertebra C3",
+      "caras_originales": 2374,
+      "caras_exportadas": 2374
+    },
+    {
+      "objeto": "Vertebra C4",
+      "caras_originales": 1938,
+      "caras_exportadas": 1938
+    },
+    {
+      "objeto": "Vertebra C5",
+      "caras_originales": 2256,
+      "caras_exportadas": 2256
+    },
+    {
+      "objeto": "Vertebra C6",
+      "caras_originales": 2224,
+      "caras_exportadas": 2224
+    },
+    {
+      "objeto": "Vertebra C7",
+      "caras_originales": 2090,
+      "caras_exportadas": 2090
+    }
+  ]
+}

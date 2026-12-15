@@ -1,0 +1,283 @@
+[
+  {
+    "id": "carotidas",
+    "name": "Carótidas y arteria maxilar",
+    "category": "vasos",
+    "rows": [
+      [
+        "carotida-comun"
+      ],
+      [
+        "carotida-interna",
+        "carotida-externa"
+      ],
+      [
+        "temporal-superficial",
+        "maxilar-art",
+        "facial-art"
+      ],
+      [
+        "porcion-mandibular",
+        "porcion-pterigoidea",
+        "porcion-pterigopalatina",
+        "angular"
+      ],
+      [
+        "meningea-media",
+        "alveolar-inf-art",
+        "temporal-prof-ant",
+        "temporal-prof-post"
+      ],
+      [
+        "milohioidea-art"
+      ]
+    ],
+    "edges": [
+      [
+        "carotida-comun",
+        "carotida-interna"
+      ],
+      [
+        "carotida-comun",
+        "carotida-externa"
+      ],
+      [
+        "carotida-externa",
+        "temporal-superficial"
+      ],
+      [
+        "carotida-externa",
+        "maxilar-art"
+      ],
+      [
+        "carotida-externa",
+        "facial-art"
+      ],
+      [
+        "maxilar-art",
+        "porcion-mandibular"
+      ],
+      [
+        "maxilar-art",
+        "porcion-pterigoidea"
+      ],
+      [
+        "maxilar-art",
+        "porcion-pterigopalatina"
+      ],
+      [
+        "facial-art",
+        "angular"
+      ],
+      [
+        "porcion-mandibular",
+        "meningea-media"
+      ],
+      [
+        "porcion-mandibular",
+        "alveolar-inf-art"
+      ],
+      [
+        "porcion-pterigoidea",
+        "temporal-prof-ant"
+      ],
+      [
+        "porcion-pterigoidea",
+        "temporal-prof-post"
+      ],
+      [
+        "alveolar-inf-art",
+        "milohioidea-art"
+      ]
+    ]
+  },
+  {
+    "id": "v1v2v3",
+    "name": "Divisiones del trigémino",
+    "category": "ner",
+    "rows": [
+      [
+        "trigemino"
+      ],
+      [
+        "oftalmico",
+        "maxilar-ner",
+        "mandibular-ner"
+      ],
+      [
+        "frontal-ner",
+        "infraorbitario",
+        "alveolar-inf-ner"
+      ],
+      [
+        "lagrimal-ner",
+        "alveolar-post-sup-ner",
+        "milohioideo-ner"
+      ],
+      [
+        "nasociliar",
+        "auriculotemporal",
+        "lingual"
+      ]
+    ],
+    "edges": [
+      [
+        "trigemino",
+        "oftalmico"
+      ],
+      [
+        "trigemino",
+        "maxilar-ner"
+      ],
+      [
+        "trigemino",
+        "mandibular-ner"
+      ],
+      [
+        "oftalmico",
+        "frontal-ner"
+      ],
+      [
+        "oftalmico",
+        "lagrimal-ner"
+      ],
+      [
+        "oftalmico",
+        "nasociliar"
+      ],
+      [
+        "maxilar-ner",
+        "infraorbitario"
+      ],
+      [
+        "maxilar-ner",
+        "alveolar-post-sup-ner"
+      ],
+      [
+        "mandibular-ner",
+        "alveolar-inf-ner"
+      ],
+      [
+        "mandibular-ner",
+        "auriculotemporal"
+      ],
+      [
+        "mandibular-ner",
+        "lingual"
+      ],
+      [
+        "alveolar-inf-ner",
+        "milohioideo-ner"
+      ]
+    ]
+  },
+  {
+    "id": "fosas",
+    "name": "Fosas y aberturas craneales",
+    "category": "for",
+    "rows": [
+      [
+        "Fosa craneal anterior"
+      ],
+      [
+        "cribosa"
+      ],
+      [
+        "Fosa craneal media y vías relacionadas"
+      ],
+      [
+        "conducto-optico",
+        "fisura-orbitaria",
+        "redondo"
+      ],
+      [
+        "oval",
+        "espinoso",
+        "lacerum"
+      ],
+      [
+        "conducto-carotideo",
+        "esfenopetrosa"
+      ],
+      [
+        "Fosa craneal posterior"
+      ],
+      [
+        "meato",
+        "foramen-yugular",
+        "canal-hipogloso",
+        "magno"
+      ]
+    ],
+    "edges": [],
+    "note": "Mapa por región. Los puntos que se pueden ubicar en el hueso están en la lámina Base craneal."
+  },
+  {
+    "id": "mastica",
+    "name": "Masticación y reparos",
+    "category": "mas",
+    "rows": [
+      [
+        "temporal-mus",
+        "masetero"
+      ],
+      [
+        "pterigoideo-lat",
+        "pterigoideo-med"
+      ],
+      [
+        "arco-cigomatico",
+        "rama-mandibular",
+        "escotadura-mandibular"
+      ],
+      [
+        "angulo-mandibular",
+        "fosa-infratemporal",
+        "fosa-pterigopalatina"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "mimica",
+    "name": "Expresión facial y cuello",
+    "category": "fac",
+    "rows": [
+      [
+        "orbicular-ojo",
+        "orbicular-palpebral",
+        "procer"
+      ],
+      [
+        "nasal",
+        "ala-nariz",
+        "elevador-labio-ala"
+      ],
+      [
+        "elevador-labio",
+        "elevador-angulo",
+        "cigomatico-menor"
+      ],
+      [
+        "cigomatico-mayor",
+        "buccinador",
+        "orbicular-boca"
+      ],
+      [
+        "risorio",
+        "depresor-angulo",
+        "depresor-labio"
+      ],
+      [
+        "mentoniano",
+        "platisma",
+        "ecm"
+      ],
+      [
+        "digastrico",
+        "milohioideo-mus"
+      ]
+    ],
+    "edges": []
+  }
+]

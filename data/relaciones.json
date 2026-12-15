@@ -1,0 +1,15 @@
+{
+  "cribosa":[["olfatorio"],["etmoidal-ant"]],
+  "conducto-optico":[["optico","oftalmica-art"],[]],
+  "fisura-orbitaria":[["oculomotor","troclear","oftalmico","abducens","oftalmicas-ven"],["simpaticas-orbita"]],
+  "redondo":[["maxilar-ner"],[]],
+  "oval":[["mandibular-ner"],["meningea-accesoria","petroso-menor"]],
+  "espinoso":[["meningea-media","meningea-media-ven","meningeo-v3"],[]],
+  "meato":[["facial-ner","vestibulococlear","laberintica-art"],["laberintica-ven"]],
+  "foramen-yugular":[["glosofaringeo","vago","accesorio","seno-sigmoideo","seno-petroso-inf","yugular-interna"],["meningea-post"]],
+  "canal-hipogloso":[["hipogloso","plexo-hipogloso"],[]],
+  "esfenopetrosa":[[],["petroso-menor","timpanica-sup"]],
+  "lacerum":[[],["petroso-mayor","petroso-profundo","ramas-amm","venas-lacerum","carotida-interna"]],
+  "conducto-carotideo":[["carotida-interna","plexo-carotideo"],["petroso-profundo"]],
+  "magno":[["bulbo","vert-art","espinal-ant","espinal-post","accesorio"],[]]
+}
